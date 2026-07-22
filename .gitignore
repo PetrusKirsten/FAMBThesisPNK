@@ -1,0 +1,68 @@
+# Arquivos auxiliares do LaTeX
+*.acn
+*.acr
+*.alg
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.glg
+*.glo
+*.gls
+*.idx
+*.ilg
+*.ind
+*.ist
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# Saída de compilação
+build/*
+!build/.gitkeep
+
+# IDEs, sistema operacional e temporários
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+*.tmp
+*~
+
+# Python/Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Dados: não versionar automaticamente
+dados/*
+!dados/README.md
+!dados/.gitkeep
+
+# PDFs e documentos-fonte de terceiros
+fontes-locais/
+referencias-pdf/
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# O PDF final pode ser publicado deliberadamente em releases;
+# por padrão, a compilação fica apenas em build/.
+

@@ -1,0 +1,84 @@
+% !TeX program = pdflatex
+% !BIB program = bibtex
+% !TeX encoding = UTF-8
+
+\input{lib/preambulo}
+\input{config/metadata}
+
+\begin{document}
+
+% -----------------------------------------------------------------------------
+% ELEMENTOS PRÉ-TEXTUAIS
+% -----------------------------------------------------------------------------
+\pretextual
+
+\hypersetup{pageanchor=false}
+\imprimircapa
+\hypersetup{pageanchor=true}
+\imprimirfolhaderosto*
+
+% Ative estes elementos quando o conteúdo estiver disponível.
+% \input{pre-textuais/ficha-catalografica}
+% \input{pre-textuais/folha-aprovacao}
+% \input{pre-textuais/dedicatoria}
+\input{pre-textuais/agradecimentos}
+% \input{pre-textuais/epigrafe}
+
+\input{pre-textuais/resumo}
+\input{pre-textuais/abstract}
+
+\pdfbookmark[0]{\listfigurename}{lof}
+\listoffigures*
+\cleardoublepage
+
+\pdfbookmark[0]{\listtablename}{lot}
+\listoftables*
+\cleardoublepage
+
+\input{pre-textuais/lista-abreviaturas}
+% \input{pre-textuais/lista-simbolos}
+
+\pdfbookmark[0]{\contentsname}{toc}
+\tableofcontents*
+\cleardoublepage
+
+% -----------------------------------------------------------------------------
+% ELEMENTOS TEXTUAIS
+% -----------------------------------------------------------------------------
+\textual
+
+\input{capitulos/01-introducao-geral}
+\input{capitulos/02-fundamentacao-teorica}
+\input{capitulos/03-hipotese-objetivos-desenho}
+\input{capitulos/04-exploracao-carragenanas}
+\input{capitulos/05-blendas-st-car}
+\input{capitulos/06-mc3t3}
+\input{capitulos/07-condrocitos}
+\input{capitulos/08-discussao-integrativa}
+\input{capitulos/09-conclusoes}
+
+% -----------------------------------------------------------------------------
+% ELEMENTOS PÓS-TEXTUAIS
+% -----------------------------------------------------------------------------
+\postextual
+
+% Durante a montagem, exibe a bibliografia-base mesmo antes de todas as citações.
+% A lista explícita evita incluir as entradas técnicas de abntex2-options.bib.
+% No modo final, apenas itens efetivamente citados serão listados.
+\ifthesisdraft
+  \nocite{qu2019biomaterials,liu2016hierarchical,yue2006growth,huicochea2018applications,cunha2016sulfated,bavcenkova2023human,alonso2021injectable,sivashanmugam2015overview,zhu2022advanced,jafari2022carrageenans,pacheco2020carrageenan,campo2009carrageenans,cohen1998composition,menezes2023biomaterials,sutter2015vivo,harkey2017ultrasonographic,boocock2009short,liu2016thermoreversible,macartain2003physical,bui2019mixed}
+\fi
+\bibliography{bibliografia/referencias}
+
+% Ative quando houver conteúdo definitivo.
+% \begin{apendicesenv}
+%   \partapendices
+%   \input{pos-textuais/apendices/apendice-a}
+% \end{apendicesenv}
+
+% \begin{anexosenv}
+%   \partanexos
+%   \input{pos-textuais/anexos/anexo-a}
+% \end{anexosenv}
+
+\end{document}

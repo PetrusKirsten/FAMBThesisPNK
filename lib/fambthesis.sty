@@ -1,0 +1,216 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{lib/fambthesis}[2026/07/21 FAMB-FFCLRP-USP thesis style]
+
+% Pacotes essenciais e deliberadamente enxutos.
+\RequirePackage{graphicx}
+\RequirePackage{xcolor}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{booktabs}
+\RequirePackage{longtable}
+\RequirePackage{tabularx}
+\RequirePackage{multirow}
+\RequirePackage{array}
+\RequirePackage{float}
+\RequirePackage{placeins}
+\RequirePackage{pdflscape}
+\RequirePackage{pdfpages}
+\RequirePackage{caption}
+\RequirePackage{url}
+\IfFileExists{xurl.sty}{\RequirePackage{xurl}}{}
+\IfFileExists{microtype.sty}{\RequirePackage{microtype}}{}
+
+% Fonte sem serifa, próxima do layout clean do template de origem.
+\RequirePackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+% Citações e referências no sistema autor-data da ABNT.
+\RequirePackage[
+  alf,
+  abnt-emphasize=bf,
+  bibjustif,
+  recuo=0cm,
+  abnt-etal-cite=3,
+  abnt-etal-list=0,
+  abnt-etal-text=it
+]{abntex2cite}
+
+% Dimensões recomendadas para a versão digital: 3 cm (superior/esquerda)
+% e 2 cm (inferior/direita).
+\setlrmarginsandblock{3cm}{2cm}{*}
+\setulmarginsandblock{3cm}{2cm}{*}
+\checkandfixthelayout
+
+\OnehalfSpacing
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\frenchspacing
+
+% Hierarquia tipográfica.
+\renewcommand{\ABNTEXchapterfont}{\normalfont\bfseries}
+\renewcommand{\ABNTEXchapterfontsize}{\normalsize}
+\renewcommand{\ABNTEXsectionfont}{\normalfont\bfseries}
+\renewcommand{\ABNTEXsectionfontsize}{\normalsize}
+\renewcommand{\ABNTEXsubsectionfont}{\normalfont\bfseries}
+\renewcommand{\ABNTEXsubsectionfontsize}{\normalsize}
+\renewcommand{\ABNTEXsubsubsectionfont}{\normalfont}
+\renewcommand{\ABNTEXsubsubsectionfontsize}{\normalsize}
+
+\setlength{\beforechapskip}{-\onelineskip}
+\setlength{\afterchapskip}{\onelineskip}
+\setbeforesecskip{1.5\onelineskip}
+\setaftersecskip{0.75\onelineskip}
+\setbeforesubsecskip{\onelineskip}
+\setaftersubsecskip{0.5\onelineskip}
+
+% Figuras e tabelas.
+\graphicspath{
+  {figuras/}
+  {figuras/gerais/}
+  {figuras/cap04/}
+  {figuras/cap05/}
+  {figuras/cap06/}
+  {figuras/cap07/}
+  {figuras/cap08/}
+}
+\DeclareGraphicsExtensions{.pdf,.png,.jpg,.jpeg}
+
+\captionsetup{
+  justification=raggedright,
+  singlelinecheck=false,
+  labelfont=bf,
+  textfont=small,
+  skip=6pt
+}
+
+\setlength{\textfloatsep}{18pt plus 2pt minus 2pt}
+\setlength{\intextsep}{18pt plus 2pt minus 2pt}
+
+\newcommand{\Fonte}[1]{%
+  \vspace{4pt}%
+  \fonte{\normalfont\footnotesize #1}%
+}
+\newcommand{\Nota}[1]{%
+  \vspace{2pt}%
+  \fonte[Nota]{\normalfont\footnotesize #1}%
+}
+
+% Metadados institucionais complementares.
+\providecommand{\imprimirprograma}{}
+\providecommand{\imprimirdepartamento}{}
+\providecommand{\imprimirdataaprovacao}{}
+\providecommand{\imprimirbanca}{}
+
+\newcommand{\programa}[1]{\renewcommand{\imprimirprograma}{#1}}
+\newcommand{\departamento}[1]{\renewcommand{\imprimirdepartamento}{#1}}
+\newcommand{\dataaprovacao}[1]{\renewcommand{\imprimirdataaprovacao}{#1}}
+\newcommand{\banca}[1]{\renewcommand{\imprimirbanca}{#1}}
+
+% Notas de trabalho controladas por uma única chave.
+\newif\ifthesisdraft
+\thesisdraftfalse
+
+\definecolor{fambblue}{HTML}{315A7D}
+\definecolor{fambbluebg}{HTML}{EEF4F8}
+\definecolor{fambtodo}{HTML}{A24A00}
+
+\newcommand{\notadeestrutura}[1]{%
+  \ifthesisdraft
+    \par\vspace{0.5\baselineskip}
+    \noindent\begingroup
+    \setlength{\fboxsep}{8pt}%
+    \colorbox{fambbluebg}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+        \color{fambblue}\small\textbf{Nota de estrutura.} #1}}
+    \endgroup
+    \par\vspace{0.5\baselineskip}
+  \fi
+}
+
+\newcommand{\TODO}[1]{%
+  \ifthesisdraft
+    {\color{fambtodo}\textbf{[TODO: #1]}}%
+  \fi
+}
+
+% Links discretos no PDF.
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=fambblue,
+  pdfborder={0 0 0},
+  bookmarksdepth=4
+}
+
+% Nomes em português também no fallback usado por instalações mínimas sem
+% brazil.ldf. Em uma instalação completa, as definições coincidem com o babel.
+\addto\captionsenglish{%
+  \renewcommand{\contentsname}{Sumário}%
+  \renewcommand{\bibname}{Referências}%
+  \renewcommand{\listfigurename}{Lista de ilustrações}%
+  \renewcommand{\listtablename}{Lista de tabelas}%
+  \renewcommand{\agradecimentosname}{Agradecimentos}%
+  \renewcommand{\resumoname}{Resumo}%
+  \renewcommand{\listadesiglasname}{Lista de abreviaturas e siglas}%
+  \renewcommand{\listadesimbolosname}{Lista de símbolos}%
+}
+
+% Capa institucional limpa.
+\renewcommand{\imprimircapa}{%
+  \setcounter{page}{0}%
+  \begin{capa}%
+    \begin{center}
+      \begin{SingleSpace}
+        \MakeUppercase{\imprimirinstituicao}\par
+        \MakeUppercase{\imprimirprograma}\par
+      \end{SingleSpace}
+
+      \vspace{8cm}
+      {\large\bfseries\MakeUppercase{\imprimirtitulo}}\par
+      \vspace{5cm}
+
+      {\large\MakeUppercase{\imprimirautor}}\par
+      \vfill
+
+      \MakeUppercase{\imprimirlocal}\par
+      \imprimirdata
+    \end{center}
+  \end{capa}
+}
+
+% Folha de rosto específica para a tese.
+\makeatletter
+\renewcommand{\folhaderostocontent}{%
+  \begin{center}
+    \MakeUppercase{\imprimirautor}\par
+    \vspace*{\fill}
+    {\bfseries\MakeUppercase{\imprimirtitulo}}\par
+    \vspace*{\fill}
+  \end{center}
+
+  \noindent\hspace*{0.45\textwidth}
+  \begin{minipage}{0.52\textwidth}
+    \begin{SingleSpace}
+      \imprimirpreambulo\par
+      \vspace{\onelineskip}
+      \imprimirorientadorRotulo~\imprimirorientador\par
+      \abntex@ifnotempty{\imprimircoorientador}{%
+        \imprimircoorientadorRotulo~\imprimircoorientador\par}
+    \end{SingleSpace}
+  \end{minipage}
+
+  \vspace*{\fill}
+  \begin{center}
+    \MakeUppercase{\imprimirlocal}\par
+    \imprimirdata
+  \end{center}
+}
+\makeatother
+
+\AtBeginDocument{%
+  \hypersetup{
+    pdftitle={\imprimirtitulo},
+    pdfauthor={\imprimirautor},
+    pdfsubject={Tese de Doutorado -- FAMB/FFCLRP/USP}
+  }
+}
