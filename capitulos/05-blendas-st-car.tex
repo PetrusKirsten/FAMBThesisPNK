@@ -1,10 +1,60 @@
 \chapter{Engenharia multiescala das blendas de amido e carragenana}
 \label{chap:blendas-st-car}
 
-\notadeestrutura{Fonte científica canônica: manuscrito CARBPOL-D-26-04285. A qualificação será usada para recuperar contexto, decisões metodológicas e dados não publicados. Organizar a narrativa como relação estrutura--topologia--desempenho, e não como transcrição do artigo.}
+\notadeestrutura{Fonte científica canônica: manuscrito CARBPOL-D-26-04285.
+A monografia de qualificação foi usada para recuperar decisões metodológicas e
+identificar divergências. A narrativa foi reorganizada como relação
+estrutura--topologia--desempenho, e não como tradução linear do artigo.}
 
 \section{Racional, hipótese específica e desenho do estudo}
 \label{sec:cap05-racional}
+
+Hidrogéis injetáveis são redes poliméricas hidratadas capazes de escoar durante
+a aplicação e ocupar geometrias irregulares com uma intervenção menos invasiva
+do que aquela exigida por implantes pré-formados. Para desempenhar essa função,
+entretanto, não basta que o material apresente um módulo elástico elevado em
+repouso. A injeção submete a rede a uma sequência de regimes mecânicos: início
+do escoamento, cisalhamento intenso no interior da seringa e da agulha,
+relaxação após a deposição e, dependendo do local de aplicação, carregamentos
+compressivos repetidos e deformações de grande amplitude
+\cite{alonso2021injectable,bertsch2023self}. Descritores obtidos isoladamente
+podem, portanto, favorecer formulações rígidas em repouso, mas incapazes de
+escoar ou reorganizar sua estrutura após a aplicação.
+
+Neste trabalho, o amido de trigo (St) foi empregado como componente estrutural
+majoritário da matriz e combinado às carragenanas kappa (kCar) ou iota (iCar).
+As carragenanas são galactanas sulfatadas lineares que diferem principalmente
+pelo padrão de sulfatação: a kCar possui, idealmente, um grupo sulfato por
+unidade dissacarídica repetitiva, enquanto a iCar possui dois. Essa diferença
+altera densidade de carga, hidratação, coordenação iônica, associação de
+hélices e formação de zonas de junção
+\cite{campo2009carrageenans,berton2020properties,guo2022carrageenan}. Além de
+contribuírem para a gelificação, os grupos sulfato fornecem uma analogia
+química parcial com os glicosaminoglicanos da matriz extracelular cartilaginosa
+\cite{menezes2023biomaterials}. Essa analogia orientou o desenho do material,
+mas não implica equivalência funcional ou biológica entre carragenanas e
+glicosaminoglicanos nativos.
+
+O CaCl$_2$ foi utilizado para modular as associações iônicas das carragenanas e
+produzir redes com diferentes graus de conectividade. A hipótese específica
+deste capítulo foi que a identidade da carragenana e sua interação com
+Ca$^{2+}$ não controlariam apenas a rigidez inicial, mas a maneira pela qual a
+rede se rompe, escoa, reorganiza e redistribui tensões. Esperava-se,
+especificamente, que zonas de junção mais rígidas aumentassem a resistência
+inicial, porém pudessem limitar a recuperação após grandes deformações,
+enquanto uma arquitetura mais hidratada e dinamicamente associada favoreceria
+a adaptabilidade mecânica.
+
+Para testar essa hipótese, foi construída uma abordagem multiescala. Um
+protocolo reológico sequencial acompanhou a mesma amostra antes, durante e
+depois de um histórico de cisalhamento semelhante ao da injeção. Ensaios de
+compressão avaliaram retenção de tensão sob carregamento cíclico e falha sob
+grandes deformações. A espectroscopia e o imageamento Raman foram empregados
+para relacionar as respostas macroscópicas à composição e à distribuição
+espacial dos domínios poliméricos. Por fim, os parâmetros reológicos e
+mecânicos foram integrados por funções de desejabilidade, permitindo comparar
+compromissos entre requisitos concorrentes sem reduzir o desempenho do
+material a uma única medida de rigidez.
 
 \section{Materiais e métodos}
 \label{sec:cap05-metodos}
@@ -12,51 +62,673 @@
 \subsection{Materiais e nomenclatura das formulações}
 \label{sec:cap05-materiais}
 
+O amido de trigo nativo (St) foi fornecido pela Roquette Frères (Lestrem,
+França). Segundo a documentação do fornecedor e caracterizações prévias, o
+material continha pelo menos 87\% de amido, 24\% de amilose e aproximadamente
+12\% de umidade; a massa molar ponderal média da amilopectina foi de 267~MDa,
+determinada por SEC-RI/MALS. As carragenanas kappa (kCar) e iota (iCar) foram
+obtidas da Extractos Naturales Gelymar S.A. (Santiago, Chile) e utilizadas como
+recebidas. Caracterizações anteriores do laboratório indicaram massas molares
+ponderais médias de aproximadamente 29~MDa para kCar e 27~MDa para iCar,
+determinadas por cromatografia de exclusão por tamanho acoplada ao espalhamento
+de luz em múltiplos ângulos. O CaCl$_2$ foi adquirido da Acros Organics BVBA
+(Geel, Bélgica). Todas as dispersões foram preparadas com água ultrapura
+produzida por sistema Milli-Q\textsuperscript{\textregistered}.
+
+As formulações principais foram nomeadas de acordo com sua composição e
+concentração final de CaCl$_2$. Por exemplo, St+kCar 14~mM corresponde à
+blenda contendo 10\% (m/m) de St, 1\% (m/m) de kCar e 14~mM de CaCl$_2$. O
+termo ``St'' sem indicação de carragenana designa o hidrogel contendo apenas
+10\% (m/m) de amido como polímero. A matriz experimental utilizada nas
+análises principais é apresentada na Tabela~\ref{tab:cap05-formulacoes}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Formulações selecionadas após o screening para a caracterização
+  multiescala.}
+  \label{tab:cap05-formulacoes}
+  \begin{tabular}{lll}
+    \toprule
+    Grupo & Carragenana (\% m/m) & CaCl$_2$ (mM) \\
+    \midrule
+    St        & --       & 0, 7, 14 e 21 \\
+    St+kCar   & kCar, 1  & 0, 7, 14 e 21 \\
+    St+iCar   & iCar, 1  & 0, 7, 14 e 21 \\
+    \bottomrule
+  \end{tabular}
+  \Fonte{Elaborada pelo autor a partir da matriz experimental do manuscrito
+  CARBPOL-D-26-04285.}
+\end{table}
+
 \subsection{Preparação e screening das blendas}
 \label{sec:cap05-screening}
+
+Na etapa preliminar, foram preparadas dispersões contendo 5 ou 10\% (m/m) de
+St, isoladamente ou em combinação com kCar ou iCar. Nas blendas, a massa de
+carragenana correspondeu a 10\% da massa de St, resultando em concentrações
+finais de 0,5 e 1\% (m/m) de Car para as formulações com 5 e 10\% de St,
+respectivamente. Os polímeros foram adicionados à água sob agitação contínua e
+hidratados por 15~min à temperatura ambiente. Em seguida, o béquer foi
+transferido para banho-maria e mantido sob agitação mecânica a 300~rpm. Quando
+aplicável, a solução de CaCl$_2$ foi adicionada 5~min após o início do
+aquecimento. Depois que a dispersão atingiu 85~\textcelsius, essa temperatura
+foi mantida por 30~min. O material foi então vertido em moldes de placa de
+Petri ou transferido para seringas e tubos plásticos, conforme o ensaio.
+
+A capacidade de autossustentação foi avaliada pelo teste de inversão de frasco.
+As dispersões recém-preparadas foram mantidas a 4~\textcelsius\ por 24~h,
+equilibradas por 30~min à temperatura ambiente e invertidas durante 10~s. A
+seringabilidade foi avaliada qualitativamente após armazenamento nas mesmas
+condições, empregando seringas de 3~mL e agulhas 21~G, com diâmetros externo e
+interno de 0,8 e 0,5~mm, respectivamente. Foram consideradas adequadas as
+formulações que puderam ser extrudadas sem força manual excessiva e que
+mantiveram coesão após a saída da agulha
+\cite{bertsch2023self,mo2024advances,vreb2022design}.
+
+Em paralelo, géis contendo apenas 1\% (m/m) de kCar ou iCar foram preparados
+com 0, 7, 14, 21, 28 ou 42~mM de CaCl$_2$. A evolução do módulo de
+armazenamento, sua dependência com a frequência e a estabilidade da resposta
+viscoelástica foram utilizadas para selecionar níveis representativos de
+associação iônica. Essa etapa não foi empregada para escolher uma única
+formulação ``ótima'', mas para restringir o espaço experimental a condições
+capazes de produzir redes de baixa, intermediária e alta modulação por
+Ca$^{2+}$.
 
 \subsection{Reologia orientada à aplicação}
 \label{sec:cap05-reologia}
 
+As medidas reológicas foram realizadas em triplicata em reômetro rotacional
+HAAKE MARS iQ-Air (Thermo Scientific, Waltham,
+MA, Estados Unidos), equipado com placas paralelas serrilhadas de aço de
+35~mm. As amostras foram avaliadas a 37~\textcelsius\ após gelificação por
+18~h a 4~\textcelsius. A região viscoelástica linear foi determinada por
+varreduras de tensão entre 0,1 e 1000~Pa. A tensão de 5~Pa, situada no
+intervalo em que $G'$ e $G''$ permaneceram independentes da tensão aplicada,
+foi empregada nas varreduras oscilatórias subsequentes.
+
+O protocolo foi composto por seis etapas consecutivas aplicadas à mesma
+amostra (Figura~\ref{fig:cap05-protocolos}a):
+
+\begin{enumerate}
+  \item equilíbrio térmico a 37~\textcelsius\ por 180~s, sem cisalhamento;
+  \item varredura oscilatória de frequência entre 0,1 e 100~Hz, a 5~Pa, para
+  caracterizar o estado viscoelástico inicial;
+  \item cisalhamento constante a 300~s$^{-1}$ por 180~s, para promover ruptura
+  estrutural sob condição semelhante à extrusão;
+  \item redução escalonada da taxa de cisalhamento de 300 a 0,1~s$^{-1}$,
+  aguardando-se o regime estacionário em cada etapa;
+  \item repouso por 180~s entre as placas;
+  \item nova varredura oscilatória nas mesmas condições da etapa 2, para
+  quantificar a recuperação pós-cisalhamento.
+\end{enumerate}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-01-protocolos.png}
+  \caption[Protocolos reológico e mecânico orientados à aplicação.]
+  {Abordagem reológica e mecânica orientada à aplicação. (a) Protocolo
+  reológico sequencial para caracterizar o estado inicial, a ruptura sob
+  cisalhamento, o escoamento e a recuperação da mesma amostra. (b) Sequência de
+  compressão cíclica e compressão uniaxial até grandes deformações.}
+  \label{fig:cap05-protocolos}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+A dependência do módulo de armazenamento com a frequência foi descrita pela
+lei de potência
+
+\begin{equation}
+  G'(\omega)=G'_0\omega^{n'},
+  \label{eq:cap05-powerlaw}
+\end{equation}
+
+\noindent em que $G'_0$ representa o módulo de armazenamento na frequência de
+referência e $n'$ quantifica a dependência de $G'$ com a frequência.
+
+O decaimento da tensão durante o cisalhamento constante foi descrito,
+provisoriamente, por
+
+\begin{equation}
+  \tau(t)=\tau_e+(\tau_0-\tau_e)\exp\left(-\frac{t}{T}\right),
+  \label{eq:cap05-decaimento}
+\end{equation}
+
+\noindent em que $\tau_0$ e $\tau_e$ são as tensões inicial e de equilíbrio,
+respectivamente, e $T$ é a escala característica de ruptura estrutural.
+\TODO{VERIFY-C05-01: conferir no script final se a parametrização empregada foi
+$\exp(-t/T)$ e padronizar símbolo e unidade.}
+
+As curvas de escoamento foram ajustadas pelo modelo de
+Herschel--Bulkley:
+
+\begin{equation}
+  \tau(\dot{\gamma})=\tau_y+K\dot{\gamma}^{n},
+  \label{eq:cap05-hb}
+\end{equation}
+
+\noindent em que $\tau_y$ é a tensão de escoamento, $K$ é o índice de
+consistência e $n$ é o índice de comportamento de fluxo. Valores de $n<1$
+caracterizam comportamento pseudoplástico. A recuperação viscoelástica foi
+calculada por
+
+\begin{equation}
+  \text{Recuperação de }G'(\%)=
+  100\frac{G'_{0,\text{pós}}}{G'_{0,\text{pré}}}.
+  \label{eq:cap05-recuperacao}
+\end{equation}
+
 \subsection{Compressão oscilatória, carregamento cíclico e falha}
 \label{sec:cap05-compressao}
+
+Os ensaios mecânicos foram conduzidos a 37~\textcelsius. As amostras foram
+submetidas a 30 ciclos compressivos, com deformação de 7\% da altura inicial e
+frequência de 0,5~Hz (Figura~\ref{fig:cap05-protocolos}b). A amplitude foi
+selecionada com base em deformações reportadas para a cartilagem do joelho
+durante carregamento dinâmico
+\cite{sutter2015vivo,boocock2009short,harkey2017ultrasonographic}. Na sequência,
+as mesmas amostras foram comprimidas até 100\% de deformação, a 0,5~mm\,s$^{-1}$,
+para caracterizar deformabilidade e falha macroscópica. A tensão de engenharia
+foi calculada pela razão entre força e área transversal inicial. O módulo
+compressivo aparente foi obtido por regressão linear no intervalo inicial de
+2--15\% de deformação.
+
+O decaimento da tensão de pico ao longo dos ciclos foi descrito,
+provisoriamente, por
+
+\begin{equation}
+  \sigma(N)=\sigma_e+(\sigma_0-\sigma_e)
+  \exp\left(-\frac{N}{\lambda}\right),
+  \label{eq:cap05-ciclos}
+\end{equation}
+
+\noindent em que $\sigma_0$ é a tensão de pico inicial, $\sigma_e$ é a tensão
+de equilíbrio e $\lambda$ representa uma escala característica expressa em
+ciclos. \TODO{VERIFY-C05-02: confirmar no script se $\lambda$ é uma escala em
+ciclos, como indica a figura, ou uma taxa em ciclo$^{-1}$.}
+
+\TODO{VERIFY-C05-03: confirmar se o armazenamento anterior aos ensaios
+mecânicos foi de 42~h. A Seção 2.1 do manuscrito registra 36~h; a Seção 2.4 e a
+monografia registram 42~h.}
 
 \subsection{Espectroscopia e imageamento Raman}
 \label{sec:cap05-raman}
 
+Espectros e imagens Raman foram adquiridos em microscópio confocal Alpha 300R
+Plus (Witec), equipado com laser de diodo de 785~nm, potência de 100~mW e rede
+de difração de 600~linhas\,mm$^{-1}$. Os espectros foram registrados entre 0 e
+1800~cm$^{-1}$ e recortados para 315--1785~cm$^{-1}$. Espectros dos precursores
+St, kCar, iCar e CaCl$_2$ foram utilizados como referências para atribuição das
+bandas. O uso de Raman permitiu distinguir contribuições do amido e das
+carragenanas sem a interferência intensa da água observada em outras regiões
+espectrais \cite{almeida2010determination,pereira2009identification}.
+
+Para o imageamento, áreas de $200\times200$~\textmu m$^2$ foram escaneadas com
+objetiva de 10$\times$ e abertura numérica de 0,25. Cada mapa hiperespectral
+continha $100\times100$ pontos, correspondendo a resolução espacial de
+2~\textmu m por pixel. Os espectros médios foram submetidos à correção de linha
+de base, normalização e deconvolução de picos em Python 3.11, com a biblioteca
+SciPy. Áreas integradas e posições dos centroides foram extraídas de bandas
+características. Para os mapas multibanda, os dados foram suavizados por filtro
+de Savitzky--Golay de segunda ordem e nove pontos, e as imagens químicas foram
+construídas a partir das intensidades integradas, sem correção de linha de
+base.
+
+Os mapas empregaram a banda de 478~cm$^{-1}$ como descritor de domínios ricos
+em St e a banda de 851~cm$^{-1}$ como descritor da contribuição de Car.
+Tamanho, número e circularidade dos domínios, além da co-localização entre os
+dois sinais, foram quantificados para descrever fragmentação,
+compartimentalização e interpenetração da rede. Uma análise de componentes
+principais (PCA) dos espectros e uma classificação pixel a pixel dos mapas
+foram utilizadas como análises complementares.
+
 \subsection{Análises multivariadas e índice de desejabilidade}
 \label{sec:cap05-multivariada}
+
+Os parâmetros reológicos e mecânicos foram integrados em cinco eixos
+funcionais: adaptabilidade ao escoamento, retenção da forma, recuperação
+pós-cisalhamento, resiliência cíclica e tolerância à deformação. Cada parâmetro
+foi transformado em uma escala de desejabilidade de 0 a 100 por uma função
+compatível com sua interpretação física. O índice $n$ recebeu pontuação máxima
+próxima a 0,2 e penalização progressiva para valores mais altos; a tensão de
+escoamento foi avaliada por uma função com região de alta desejabilidade para
+materiais capazes de reter a forma; recuperação de $G'$ e retenção de tensão
+foram escalonadas diretamente; e a deformação na ruptura recebeu uma função
+côncava que penalizou falhas precoces.
+
+As escolhas matemáticas estabelecem preferências de projeto e não limiares
+universais. Por essa razão, os polígonos de desejabilidade foram interpretados
+como ferramenta comparativa entre formulações submetidas ao mesmo protocolo,
+e não como prova de adequação clínica.
 
 \subsection{Análise estatística}
 \label{sec:cap05-estatistica}
 
+O processamento, o ajuste dos modelos e a visualização foram realizados em
+Python por rotinas desenvolvidas para o estudo. Os ajustes foram conduzidos
+separadamente em cada réplica antes do cálculo das estatísticas descritivas.
+Os resultados são apresentados como média $\pm$ desvio-padrão de ao menos três
+réplicas independentes. Quando aplicável, as formulações foram comparadas por
+ANOVA de uma via seguida do teste de Tukey, adotando-se $p<0{,}05$.
+\TODO{VERIFY-C05-05: confirmar nos scripts finais que todas as barras das
+figuras principais representam desvio-padrão, e não erro-padrão.}
+
 \section{Resultados e discussão}
 \label{sec:cap05-resultados}
 
-\subsection{Formação, estabilidade e extrusão}
+\subsection{Formação, estabilidade e estado viscoelástico inicial}
 \label{sec:cap05-formacao}
+
+As formulações contendo 5\% de St não apresentaram simultaneamente
+autossustentação e extrusão coesa, mesmo na presença de Car. Em contraste, os
+géis com 10\% de St conservaram a forma no teste de inversão e puderam ser
+extrudados, justificando a seleção dessa concentração como matriz estrutural.
+O screening dos géis contendo apenas Car mostrou máximo de $G'$ próximo de
+14~mM de CaCl$_2$ para kCar e melhor estabilização da resposta de iCar em torno
+de 21~mM. A partir desses resultados, 0, 7, 14 e 21~mM foram selecionados para
+as blendas. O conjunto incluiu, assim, a condição sem sal e níveis que
+abrangeram a região de maior reforço das duas carragenanas.
+
+O estado inicial das redes foi caracterizado antes do cisalhamento
+(Figura~\ref{fig:cap05-visco-inicial}). Todas as formulações apresentaram
+predomínio elástico, com $G'>G''$ ao longo da faixa de frequência. Os géis de St
+permaneceram na ordem de $10^3$~Pa e variaram pouco com a concentração de
+CaCl$_2$, comportamento compatível com a ausência de zonas de junção sulfatadas
+capazes de coordenar Ca$^{2+}$. A incorporação de kCar produziu reforço
+acentuado e não monotônico: $G'_0$ atingiu valores próximos de $10^4$~Pa em
+concentrações intermediárias de CaCl$_2$ e diminuiu em 21~mM. Já as blendas
+St+iCar apresentaram aumento progressivo de $G'_0$, partindo da ordem de
+$10^3$~Pa e ultrapassando $2\times10^3$~Pa, acompanhado de menor dependência
+com a frequência.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-02-viscoelasticidade-inicial.png}
+  \caption[Estado viscoelástico inicial das redes St--Car.]
+  {Estado viscoelástico das redes St--Car antes do cisalhamento.
+  (a) Varreduras de frequência representativas para 14~mM de CaCl$_2$;
+  símbolos preenchidos e vazios representam $G'$ e $G''$, respectivamente.
+  (b) Módulo de armazenamento de referência ($G'_0$). (c) Expoente de
+  frequência ($n'$) obtido pela Equação~\ref{eq:cap05-powerlaw}.}
+  \label{fig:cap05-visco-inicial}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+A resposta de kCar indica uma janela de associação iônica na qual a formação e
+a agregação de hélices maximizam a conectividade mecânica. Acima dessa janela,
+o aumento da concentração de íons não se converte necessariamente em maior
+conectividade efetiva e pode favorecer heterogeneidade ou domínios
+superassociados. Em iCar, a maior densidade de sulfatação e a coordenação de
+Ca$^{2+}$ mediada por água favorecem uma estabilização mais progressiva das
+hélices \cite{brenner2014rheology,janaswamy2002effect,hilliou2021structure}.
+Logo, a comparação do estado intacto já mostrou que ``mais cálcio'' não é
+sinônimo de ``rede melhor'', e que a arquitetura da Car determina a forma da
+resposta à modulação iônica.
 
 \subsection{Fluxo e resposta durante a injeção simulada}
 \label{sec:cap05-fluxo}
 
+Sob taxa de cisalhamento constante de 300~s$^{-1}$, todas as formulações
+apresentaram decaimento da tensão, evidenciando a ruptura progressiva de
+associações físicas. Os três parâmetros da
+Figura~\ref{fig:cap05-ruptura-cisalhamento} descrevem momentos distintos desse
+processo. A tensão inicial $\tau_0$ quantifica a resistência ao início do
+escoamento; $T$ descreve a escala temporal de ruptura; e $\tau_e$ representa a
+resistência residual após a reorganização sob fluxo persistente.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-03-ruptura-cisalhamento.png}
+  \caption[Ruptura estrutural sob cisalhamento constante.]
+  {Ruptura estrutural sob cisalhamento constante. (a) Tensão inicial
+  $\tau_0$. (b) Escala característica $T$ do decaimento. (c) Tensão de
+  equilíbrio $\tau_e$ para St, St+kCar e St+iCar em função da concentração de
+  CaCl$_2$.}
+  \label{fig:cap05-ruptura-cisalhamento}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+As blendas St+kCar apresentaram os maiores valores de $\tau_0$ em 7 e 14~mM,
+coerentes com o reforço observado no estado viscoelástico inicial. Entretanto,
+uma vez iniciado o cisalhamento, essas redes exibiram as menores escalas
+temporais de ruptura. A resistência inicial elevada foi, portanto, acompanhada
+de liberação rápida de tensão, característica de uma rede rígida que se
+fragmenta em vez de se reorganizar gradualmente. Em 21~mM, tanto $\tau_0$
+quanto $\tau_e$ diminuíram acentuadamente, reforçando a interpretação de que o
+excesso de associação iônica produziu conectividade menos eficiente.
+
+As formulações St+iCar apresentaram resistência inicial moderada e valores mais
+altos de $\tau_e$ nas menores concentrações de CaCl$_2$. A redução progressiva
+da tensão durante o cisalhamento ocorreu sem a queda abrupta característica de
+St+kCar. Esse perfil é compatível com uma rede hidratada capaz de alinhar
+cadeias e redistribuir associações sob fluxo. Os géis de St, por sua vez,
+ofereceram baixa resistência residual após a ruptura, especialmente em 7~mM,
+indicando que os entrelaçamentos físicos do amido, quando rompidos, sustentaram
+pouca tensão no regime de fluxo.
+
+As curvas obtidas durante a redução escalonada da taxa de cisalhamento foram
+ajustadas pelo modelo de Herschel--Bulkley
+(Figura~\ref{fig:cap05-herschel-bulkley}). Os géis de St apresentaram
+$\tau_y$ baixo, aproximadamente 10--35~Pa, e pseudoplasticidade moderada
+($n\approx0{,}5$). St+kCar atingiu $\tau_y$ próximo de 110~Pa em 14~mM, mas
+apresentou valores de $n$ de até aproximadamente 0,75, revelando menor
+capacidade de reduzir a resistência à medida que a taxa de cisalhamento
+aumentou. St+iCar exibiu o maior $K$ e o menor $n$, que alcançou cerca de 0,2
+em 14~mM. Assim, embora a blenda mantivesse resistência durante o fluxo, sua
+viscosidade aparente diminuía fortemente sob cisalhamento elevado, combinação
+favorável à extrusão.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-04-herschel-bulkley.png}
+  \caption[Comportamento de fluxo pelo modelo de Herschel--Bulkley.]
+  {Comportamento de fluxo descrito pelo modelo de Herschel--Bulkley.
+  (a) Interpretação física dos parâmetros. (b) Tensão de escoamento
+  $\tau_y$. (c) Índice de consistência $K$. (d) Índice de comportamento de
+  fluxo $n$.}
+  \label{fig:cap05-herschel-bulkley}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+Esses resultados expõem um compromisso que não seria identificado apenas por
+$G'$ ou por $\tau_y$. A kCar aumentou intensamente a resistência à deformação
+inicial, mas reduziu o alinhamento e a reorganização sob fluxo. A iCar não
+maximizou a rigidez, porém combinou resistência no regime estacionário com
+pseudoplasticidade acentuada. O escoamento das blendas deve, portanto, ser
+interpretado como resultado simultâneo da intensidade e da reversibilidade das
+associações, e não como consequência direta de uma densidade genérica de
+reticulação.
+
 \subsection{Recuperação estrutural e viscoelástica}
 \label{sec:cap05-recuperacao}
+
+Após o cisalhamento constante, a curva de fluxo e 3~min de repouso, todas as
+formulações apresentaram $G'_0$ inferior ao valor inicial
+(Figura~\ref{fig:cap05-recuperacao}). O grau de perda, entretanto, foi
+fortemente dependente da composição. Os géis de St recuperaram menos de 30\%
+do módulo inicial, indicando que os entrelaçamentos da fase contínua rica em
+amilose não restabeleceram, no intervalo do experimento, a conectividade
+anterior ao cisalhamento.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-05-recuperacao.png}
+  \caption[Recuperação viscoelástica após cisalhamento.]
+  {Recuperação viscoelástica após cisalhamento semelhante ao da
+  injeção. (a) $G'_0$ antes e depois do histórico de fluxo. (b) Recuperação de
+  $G'_0$. (c) Representação conceitual da ruptura e reorganização das redes de
+  St, St+kCar e St+iCar.}
+  \label{fig:cap05-recuperacao}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+A kCar elevou consideravelmente o $G'_0$ antes do cisalhamento, mas não
+produziu recuperação proporcional. Mesmo quando o módulo pós-cisalhamento
+permaneceu superior ao módulo inicial dos géis de St, a fração recuperada foi
+baixa. A interpretação proposta é que agregados helicoidais rígidos e
+localizados funcionaram como zonas de junção eficientes no estado intacto,
+porém se fragmentaram sob fluxo e não restabeleceram rapidamente a
+conectividade global.
+
+O comportamento de St+iCar foi distinto. A formulação sem CaCl$_2$ recuperou
+aproximadamente 91\% do $G'_0$ inicial, e as condições contendo Ca$^{2+}$
+mantiveram frações superiores às de St e St+kCar. A maior sulfatação e
+hidratação de iCar favorecem associações mais distribuídas e reversíveis,
+permitindo que a deformação seja acompanhada por alinhamento e relaxação das
+hélices, em vez de ruptura localizada. A literatura descreve, de modo
+consistente, géis de iCar como mais flexíveis e tolerantes à deformação, em
+contraste com a maior rigidez e fragilidade dos géis de kCar
+\cite{brenner2014rheology,fuchs2024gel,jiang2021insight,necas2013carrageenan}.
+Neste sistema, a recuperação elevada mostrou que adaptabilidade não resulta de
+baixa resistência, mas da possibilidade de desfazer e restabelecer contatos
+mantendo a continuidade da rede.
 
 \subsection{Resposta a carregamento cíclico e falha}
 \label{sec:cap05-falha}
 
+O carregamento cíclico permitiu distinguir resistência inicial de manutenção
+da resposta mecânica. Os géis de St apresentaram baixos valores de
+$\sigma_0$ e $\sigma_e$, além das maiores escalas de perda de tensão ao longo
+dos ciclos, refletindo baixa capacidade de transferência interna de carga
+(Figura~\ref{fig:cap05-compressao-ciclica}). As blendas St+kCar exibiram os
+maiores valores de $\sigma_0$ e $\sigma_e$, com máximo em concentrações
+intermediárias de CaCl$_2$. O reforço iônico aumentou, portanto, a carga
+suportada no início e após a estabilização do ciclo, mas a resposta continuou
+sensível à fadiga.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-06-compressao-ciclica.png}
+  \caption[Resposta à compressão cíclica.]
+  {Resposta à compressão cíclica a 0,5~Hz e 7\% de deformação.
+  (a) Relação entre o protocolo e o carregamento articular. (b) Tensão inicial
+  $\sigma_0$. (c) Escala característica $\lambda$ da perda de tensão.
+  (d) Tensão de equilíbrio $\sigma_e$.}
+  \label{fig:cap05-compressao-ciclica}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+St+iCar apresentou valores intermediários de $\sigma_0$ e $\sigma_e$ e os
+menores valores do parâmetro ajustado $\lambda$ em grande parte das condições.
+Em 14~mM, $\lambda$ ficou na faixa de aproximadamente 2--5 ciclos, inferior
+aos valores observados para St e St+kCar na mesma representação; em 21~mM, os
+grupos convergiram. A direção física associada a essa diferença não é
+consolidada nesta versão, porque a equação registrada no manuscrito e a
+unidade apresentada na figura correspondem a parametrizações distintas
+(Equação~\ref{eq:cap05-ciclos}). Até a conferência do script, $\lambda$ é
+tratado apenas como descritor do ajuste, e a estabilidade cíclica deve ser
+interpretada prioritariamente pelas curvas experimentais e pela retenção de
+tensão. Conceitualmente, redes com ligações físicas reversíveis podem retardar
+a evolução do dano por reorganizarem contatos durante o carregamento
+\cite{bai2019fatigue,bao2023rapid}.
+
+Os ensaios até 100\% de deformação revelaram mecanismos de falha coerentes com
+essa leitura (Figura~\ref{fig:cap05-falha-compressiva}). O St suportou grande
+deformação sem uma fratura catastrófica bem definida. A amostra perdeu coesão
+por fragmentação progressiva, combinando alta deformabilidade e baixa
+capacidade de suportar carga. A incorporação de kCar aumentou o módulo
+compressivo aparente e a tensão máxima, sobretudo em 7 e 14~mM, mas a ruptura
+ocorreu logo após o pico, com queda abrupta de tensão, menor deformação na
+falha e fratura localizada. As zonas de junção rígidas resistiram à deformação
+inicial, porém limitaram a redistribuição de tensões e favoreceram propagação
+de trincas.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-07-falha-compressiva.png}
+  \caption[Resposta e falha sob compressão uniaxial.]
+  {Resposta mecânica e padrões macroscópicos de falha sob compressão
+  uniaxial. (a--c) Curvas tensão--deformação de St, St+kCar e St+iCar; os
+  destaques representam as morfologias observadas em 14~mM de CaCl$_2$.
+  (d) Módulo compressivo aparente calculado entre 2 e 15\% de deformação.
+  (e) Deformação na ruptura.}
+  \label{fig:cap05-falha-compressiva}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+As blendas St+iCar ocuparam uma região intermediária: os módulos aparentes
+permaneceram próximos aos de St em várias condições, mas as curvas aumentaram
+progressivamente sem a queda pós-pico abrupta de St+kCar. A falha conservou
+parte da estrutura e se distribuiu por uma região maior da amostra. Essa
+resposta indica dissipação mais homogênea e combina deformabilidade
+viscoelástica com coesão superior à do St isolado. Estratégias de engenharia
+de cartilagem frequentemente procuram justamente evitar a oposição simplista
+entre rigidez e deformabilidade, reconhecendo que uma matriz injetável inicial
+não precisa reproduzir imediatamente a rigidez em MPa da cartilagem madura
+\cite{hashemiafzal2025advancements,gubert2026osteochondral}. Os módulos em kPa
+obtidos aqui posicionam as blendas como matrizes transitórias, conformáveis e
+hidratadas, e não como substitutos imediatos para suporte integral de carga.
+
 \subsection{Modulação dependente de cálcio e da arquitetura da carragenana}
 \label{sec:cap05-calcio}
+
+Considerados em conjunto, os ensaios mostraram que o Ca$^{2+}$ atuou como
+modulador, e não como agente de reforço universal. Em St+kCar, concentrações
+intermediárias maximizaram $G'_0$, $\tau_0$, $\tau_y$, $\sigma_0$ e
+$\sigma_e$. O mesmo intervalo, porém, produziu recuperação pós-cisalhamento
+limitada e falha compressiva mais abrupta. A redução do desempenho em 21~mM é
+compatível com heterogeneidade crescente e zonas de junção
+superestabilizadas, que aumentam a rigidez local sem ampliar a conectividade
+efetiva da rede.
+
+Em St+iCar, o reforço viscoelástico foi mais gradual e não resultou na mesma
+fragilização. A formulação sem CaCl$_2$ apresentou a maior recuperação de
+$G'$, enquanto concentrações intermediárias favoreceram pseudoplasticidade e
+estabilidade cíclica. O resultado não define uma única concentração ótima para
+todas as funções. Ele demonstra que os objetivos de projeto precisam
+especificar qual etapa mecânica será priorizada: retenção inicial da forma,
+facilidade de fluxo, recuperação ou tolerância ao carregamento.
+
+A identidade da Car foi a variável que definiu a natureza do compromisso. A
+kCar gerou uma rede de alto reforço local e baixa reversibilidade; a iCar
+produziu uma rede menos rígida, porém mais capaz de reorganização. A
+concentração de CaCl$_2$ modulou a intensidade dessas tendências, mas não
+inverteu a resposta característica de cada arquitetura.
 
 \subsection{Organização molecular, PCA e topologia das interações}
 \label{sec:cap05-topologia}
 
+Os espectros Raman confirmaram a preservação das assinaturas dos precursores e
+indicaram alterações compatíveis com coordenação de Ca$^{2+}$ aos ésteres
+sulfato das carragenanas. Na PCA, as formulações St, St+kCar e St+iCar formaram
+agrupamentos distintos. A composição polimérica explicou a principal fonte de
+variância, enquanto a concentração de CaCl$_2$ modulou secundariamente as
+amostras dentro de cada grupo. Contribuições próximas de 478, 851 e
+1093~cm$^{-1}$ foram importantes no primeiro componente; o segundo componente
+auxiliou a separação entre kCar e iCar. A análise espectral sustentou, assim,
+que a identidade da Car governou a organização molecular e que o íon ajustou
+essa arquitetura.
+
+O imageamento forneceu a ligação espacial que faltava aos espectros médios
+(Figura~\ref{fig:cap05-raman-topologia}). Nos géis de St, os domínios
+apresentaram circularidade mediana próxima de 0,97--1,00 e área mediana em
+torno de 0,45~\textmu m$^2$, comportamento compatível com regiões dispersas
+quase esféricas. A adição das carragenanas reduziu a circularidade para cerca
+de 0,73 e aumentou a área dos domínios de St; na condição sem CaCl$_2$, por
+exemplo, a mediana aumentou de aproximadamente 0,47 para
+0,81~\textmu m$^2$. A perda da geometria esférica indica que a fase de Car
+impôs restrições topológicas e ampliou a interface entre os polissacarídeos,
+favorecendo estruturas mais extensas e irregulares.
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[height=0.78\textheight,keepaspectratio]{fig05-08-raman-topologia.png}
+  \caption[Organização espacial das redes por imageamento Raman.]
+  {Organização espacial das redes quantificada por imageamento Raman.
+  (a) Mapas multibanda: St em azul (478~cm$^{-1}$), Car em vermelho
+  (851~cm$^{-1}$) e sobreposição em magenta; barra de escala de 50~\textmu m.
+  (b--d) Área, número e circularidade dos domínios de St. (e--f) Área e número
+  dos domínios de Car. (g) Co-localização entre os polímeros como descritor de
+  interpenetração.}
+  \label{fig:cap05-raman-topologia}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+Em 14~mM de CaCl$_2$, St+kCar apresentou menor interpenetração e maior número
+de domínios isolados ricos em Car. A classificação pixel a pixel confirmou
+uma fração mais alta de regiões dominadas por carragenana, especialmente em
+concentrações intermediárias e elevadas de CaCl$_2$. Esse padrão sugere
+segregação em microdomínios: hélices de kCar fortemente ionotrópicas se
+autoassociam em regiões localizadas, criando descontinuidades mecânicas e
+concentradores de tensão. A compartimentalização fornece uma base
+microestrutural para a alta rigidez inicial, a recuperação limitada e a falha
+frágil observadas macroscopicamente.
+
+Na mesma concentração de CaCl$_2$, St+iCar apresentou maior co-localização e
+domínios de Car mais extensos. A fração de pixels com sobreposição St/Car
+também foi superior, indicando que o Ca$^{2+}$ estabilizou uma topologia mais
+integrada em vez de induzir a mesma segregação observada para kCar. A
+continuidade espacial favorece transferência de tensão por uma região maior da
+rede e permite que a energia de deformação seja dissipada por reorganização
+viscoelástica, em vez de fratura localizada. Essa interpretação é coerente com
+a falha compressiva progressiva e a elevada recuperação de St+iCar.
+
+Embora o termo rede interpenetrante seja útil para descrever a co-localização,
+os mapas Raman não demonstram, por si sós, interpenetração molecular no sentido
+estrito de duas redes reticuladas independentes. Aqui, o termo designa uma
+topologia espacial com maior sobreposição e continuidade entre domínios de St
+e Car. Essa distinção evita atribuir ao imageamento uma resolução molecular que
+o método não possui.
+
 \subsection{Integração estrutura--topologia--desempenho}
 \label{sec:cap05-integracao}
+
+As funções de desejabilidade sintetizaram os compromissos identificados pelos
+ensaios sem substituir sua interpretação física
+(Figura~\ref{fig:cap05-desejabilidade}). O St sem CaCl$_2$ produziu um polígono
+contraído, devido à baixa retenção de forma e à limitada resiliência mecânica.
+St+kCar 14~mM obteve alta pontuação no eixo associado à tensão de escoamento,
+mas perdeu área nos eixos de recuperação e deformabilidade. A geometria do
+polígono espelhou a topologia compartimentalizada observada por Raman: o
+reforço localizado melhorou a resistência inicial, ao custo de menor
+adaptabilidade.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{fig05-09-desejabilidade.png}
+  \caption[Mapeamento multivariado do desempenho.]
+  {Mapeamento multivariado do desempenho das formulações selecionadas.
+  Os eixos representam adaptabilidade ao fluxo, retenção da forma, recuperação
+  pós-cisalhamento, resiliência cíclica e tolerância à deformação. As
+  pontuações são comparativas e dependem das funções de desejabilidade
+  definidas para este estudo.}
+  \label{fig:cap05-desejabilidade}
+  \Fonte{Elaborada pelo autor; adaptada do manuscrito
+  CARBPOL-D-26-04285.}
+\end{figure}
+
+St+iCar apresentou o polígono mais expandido e equilibrado. A formulação não
+maximizou todos os parâmetros, mas combinou pseudoplasticidade, recuperação,
+estabilidade cíclica e deformação distribuída. O resultado representa um
+compromisso funcional mais amplo e não uma otimização absoluta. Outros locais
+de aplicação ou métodos de injeção poderiam deslocar os alvos das funções e,
+consequentemente, a classificação relativa das formulações.
+
+O conjunto das análises permite propor a seguinte relação causal: o padrão de
+sulfatação governa hidratação e associação helicoidal; o Ca$^{2+}$ modula a
+intensidade e a distribuição dessas associações; a distribuição espacial
+define se a tensão é concentrada ou redistribuída; e essa topologia determina
+o compromisso macroscópico entre rigidez, fluxo, recuperação e falha. Nesse
+encadeamento, a melhor resposta não emerge da maximização da densidade de
+junções, mas da formação de uma arquitetura contínua com interações
+suficientemente fortes para sustentar a forma e suficientemente reversíveis
+para permitir reorganização.
 
 \section{Conclusão parcial e transição para os modelos celulares}
 \label{sec:cap05-conclusao}
 
-% TODO: explicitar que os ensaios em solução investigam a contribuição bioquímica
-% das carragenanas sem validar diretamente as blendas St:Car.
+A hipótese específica foi sustentada: a identidade da carragenana e sua
+interação com Ca$^{2+}$ controlaram não apenas a rigidez inicial das blendas,
+mas os mecanismos de escoamento, recuperação e falha. St+kCar formou redes
+fortemente reforçadas em concentrações intermediárias de CaCl$_2$, porém
+compartimentalizadas, com ruptura rápida sob cisalhamento, baixa recuperação e
+falha compressiva localizada. St+iCar formou uma topologia mais integrada e
+adaptável, associada a pseudoplasticidade pronunciada, recuperação de até
+aproximadamente 91\%, menor degradação sob carregamento cíclico e deformação
+mais distribuída antes da falha.
 
+O capítulo também demonstra que nenhum descritor isolado é suficiente para
+selecionar um hidrogel injetável. Rigidez elevada pode coexistir com
+fragilidade, enquanto uma rede mais macia pode apresentar recuperação e
+tolerância à deformação superiores. A integração de reologia sequencial,
+compressão, Raman e desejabilidade forneceu critérios de projeto baseados na
+reversibilidade e na topologia das interações, e não apenas na intensidade do
+reforço iônico.
+
+Esses resultados estabelecem a função estrutural das carragenanas nas blendas
+St--Car, mas não demonstram sua bioatividade celular. Nos capítulos seguintes,
+as carragenanas são avaliadas em solução, separadas da arquitetura do hidrogel,
+para investigar se sua identidade química também modula respostas
+bioquímicas. Essa mudança de sistema reduz a interferência da topologia do
+material e testa uma pergunta complementar; ela não constitui validação
+biológica direta das formulações St--Car aqui caracterizadas. A eventual
+integração entre desempenho físico e resposta celular dependerá de ensaios
+futuros realizados com as próprias blendas e de uma formulação compatível com
+condições de cultura e aplicação.

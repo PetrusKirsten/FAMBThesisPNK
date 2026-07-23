@@ -3,16 +3,17 @@
 Atualizado inicialmente em 2026-07-21. Datas devem ser revisadas após a primeira reunião de planejamento.
 
 | ID | Tema | Pergunta ou pendência | Categoria | Prioridade | Responsável | Prazo | Status | Próxima ação | Evidência necessária |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|---|---|---|---|
+| LAT-01 | LaTeX | Validar compilação limpa em Windows/MiKTeX | LaTeX | Alta | Petrus | 2026-07-27 | Não iniciado | Descompactar e executar `latexmk -pdf main.tex` | PDF e log sem erro fatal |
 | ADM-01 | Depósito | Confirmar antecedência entre depósito, banca e defesa | Documentação | Crítica | Petrus | 2026-07-31 | Não iniciado | Consultar a secretaria do FAMB | Resposta por e-mail ou regulamento vigente |
 | ADM-02 | Formatação | Confirmar redação oficial do preâmbulo e título concedido | Documentação | Alta | Petrus | 2026-08-07 | Não iniciado | Enviar capa/folha de rosto à secretaria | Modelo ou confirmação formal |
 | DOC-01 | Fontes | Preservar carta/número de submissão do manuscrito | Documentação | Crítica | Petrus | 2026-07-31 | Em andamento | Arquivar comprovante do CARBPOL-D-26-04285 | Carta ou e-mail oficial |
 | C04-01 | Screening | Inventariar todas as formulações e arquivos de 2023 | Documentação | Alta | Petrus | 2026-08-03 | Não iniciado | Preencher matriz amostra × ensaio × arquivo | Inventário completo |
 | C04-02 | Screening | Definir dados do corpo principal versus apêndice | Decisão de escopo | Média | Petrus/orientadora | 2026-08-14 | Não iniciado | Propor seleção por mensagem científica | Lista aprovada |
 | C04-03 | Screening | Consolidar FTIR, molhabilidade e energia de superfície | Análise de dados | Alta | Petrus | 2026-08-14 | Não iniciado | Reunir dados finais e estatísticas | Figuras/tabelas finais |
-| C05-01 | St:Car | Mapear manuscrito para a estrutura do capítulo 5 | Escrita | Alta | Petrus | 2026-07-31 | Em andamento | Preencher mapa seção original → seção da tese | Mapa de migração concluído |
-| C05-02 | St:Car | Identificar dados úteis ausentes do artigo | Documentação | Média | Petrus | 2026-08-07 | Não iniciado | Comparar qualificação, caderno e manuscrito | Lista de dados com destino |
-| C05-03 | St:Car | Preparar figuras do manuscrito no formato da tese | Figura | Alta | Petrus | 2026-08-14 | Não iniciado | Recuperar fontes editáveis e padronizar | Figuras finais e scripts/fontes |
+| C05-01 | St:Car | Mapear manuscrito para a estrutura do capítulo 5 | Escrita | Alta | Petrus | 2026-07-31 | Concluído | Usar `MAPA_MIGRACAO_CAP05.md` durante a redação | Mapa de migração concluído |
+| C05-02 | St:Car | Identificar dados úteis ausentes do artigo | Documentação | Média | Petrus | 2026-08-07 | Em andamento | Resolver VERIFY-C05-01 a VERIFY-C05-05 contra scripts/caderno | Lista de divergências e decisões finais |
+| C05-03 | St:Car | Preparar figuras do manuscrito no formato da tese | Figura | Alta | Petrus | 2026-08-14 | Em andamento | Nove figuras finais inseridas; decidir tradução/padronização e recuperar fontes editáveis | Figuras finais e scripts/fontes |
 | C06-01 | MC3T3 | Consolidar número de réplicas e concentrações finais | Método | Crítica | Petrus | 2026-07-31 | Não iniciado | Conferir caderno, planilhas e protocolos | Tabela mestre do desenho experimental |
 | C06-02 | MC3T3 | Consolidar TNAP e Alizarin | Análise de dados | Crítica | Petrus | 2026-08-07 | Em andamento | Congelar bases e resultados estatísticos | Tabelas e figuras reproduzíveis |
 | C06-03 | MC3T3 | Finalizar ou decidir o destino da RT-qPCR | Decisão de escopo | Crítica | Petrus/orientadora | 2026-08-07 | Em andamento | Registrar dados disponíveis e viabilidade | Decisão formal e justificativa |

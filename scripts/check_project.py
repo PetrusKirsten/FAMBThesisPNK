@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TEX_FILES = sorted(ROOT.rglob("*.tex"))
-BIB_FILE = ROOT / "bibliografia" / "referencias.bib"
+BIB_FILES = sorted((ROOT / "bibliografia").glob("*.bib"))
 GRAPHIC_DIRS = [
     ROOT / "figuras",
     ROOT / "figuras" / "gerais",
@@ -85,16 +85,26 @@ def main() -> int:
         if len(paths) > 1:
             errors.append(f"Label duplicado '{label}': {', '.join(map(str, paths))}")
 
-    if not BIB_FILE.exists():
-        errors.append("Arquivo bibliográfico ausente: bibliografia/referencias.bib")
+    if not BIB_FILES:
+        errors.append("Nenhum arquivo bibliográfico encontrado em bibliografia/")
         bib_count = 0
     else:
-        bib_text = BIB_FILE.read_text(encoding="utf-8")
-        bib_keys = re.findall(r"@\w+\s*\{\s*([^,\s]+)\s*,", bib_text, flags=re.IGNORECASE)
+        bib_keys: list[str] = []
+        bib_locations: dict[str, list[Path]] = defaultdict(list)
+        for bib_path in BIB_FILES:
+            bib_text = bib_path.read_text(encoding="utf-8")
+            keys = re.findall(r"@\w+\s*\{\s*([^,\s]+)\s*,", bib_text, flags=re.IGNORECASE)
+            bib_keys.extend(keys)
+            for key in keys:
+                bib_locations[key].append(bib_path.relative_to(ROOT))
         bib_count = len(bib_keys)
         repeated = sorted(key for key, count in __import__("collections").Counter(bib_keys).items() if count > 1)
         if repeated:
-            errors.append(f"Chaves BibTeX duplicadas: {', '.join(repeated)}")
+            details = "; ".join(
+                f"{key} ({', '.join(map(str, bib_locations[key]))})"
+                for key in repeated
+            )
+            errors.append(f"Chaves BibTeX duplicadas: {details}")
 
     if todo_count:
         warnings.append(f"TODOs/comentários de pendência encontrados: {todo_count}")
@@ -117,4 +127,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
