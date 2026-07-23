@@ -96,11 +96,13 @@
 
 % Metadados institucionais complementares.
 \providecommand{\imprimirprograma}{}
+\providecommand{\imprimirprogramacapa}{\imprimirprograma}
 \providecommand{\imprimirdepartamento}{}
 \providecommand{\imprimirdataaprovacao}{}
 \providecommand{\imprimirbanca}{}
 
 \newcommand{\programa}[1]{\renewcommand{\imprimirprograma}{#1}}
+\newcommand{\programacapa}[1]{\renewcommand{\imprimirprogramacapa}{#1}}
 \newcommand{\departamento}[1]{\renewcommand{\imprimirdepartamento}{#1}}
 \newcommand{\dataaprovacao}[1]{\renewcommand{\imprimirdataaprovacao}{#1}}
 \newcommand{\banca}[1]{\renewcommand{\imprimirbanca}{#1}}
@@ -112,6 +114,9 @@
 \definecolor{fambblue}{HTML}{315A7D}
 \definecolor{fambbluebg}{HTML}{EEF4F8}
 \definecolor{fambtodo}{HTML}{A24A00}
+\definecolor{fambcover}{HTML}{1094AB}
+\definecolor{fambcoversecondary}{HTML}{64C4D2}
+\definecolor{fambcoveryellow}{HTML}{FCB421}
 
 \newcommand{\notadeestrutura}[1]{%
   \ifthesisdraft
@@ -155,41 +160,70 @@
   \renewcommand{\listadesimbolosname}{Lista de símbolos}%
 }
 
-% Capa institucional limpa.
+% Capa institucional assimétrica, inspirada na identidade visual dos relatórios
+% da FFCLRP. O bloco do título usa a paleta oficial da USP e avança sobre a
+% margem direita para terminar exatamente na borda da página.
 \renewcommand{\imprimircapa}{%
   \setcounter{page}{0}%
   \begin{capa}%
-    \begin{center}
-      \noindent
-      \begin{minipage}[c]{0.15\textwidth}
-        \raggedright
-        \includegraphics[
-          width=2.2cm,
-          trim={30 120 20 120},
-          clip
-        ]{lib/usp-logo.png}
-      \end{minipage}%
-      \hfill
-      \begin{minipage}[c]{0.83\textwidth}
-        \begin{SingleSpace}
-          \raggedright\footnotesize
-          \MakeUppercase{\imprimirinstituicao}\par
-          \vspace{2pt}
-          {\fontsize{9pt}{10.8pt}\selectfont
-            \MakeUppercase{\imprimirprograma}\par}
-        \end{SingleSpace}
-      \end{minipage}
+    \begin{SingleSpace}
+      \raggedright
 
-      \vspace{8cm}
-      {\large\bfseries\MakeUppercase{\imprimirtitulo}}\par
-      \vspace{5cm}
+      \includegraphics[
+        width=2.8cm,
+        trim={30 120 20 120},
+        clip
+      ]{lib/usp-logo.png}\par
 
-      {\large\MakeUppercase{\imprimirautor}}\par
+      \vspace{0.7cm}
+
+      {\footnotesize\bfseries
+        \MakeUppercase{\imprimirinstituicao}\par
+        \MakeUppercase{\imprimirdepartamento}\par
+        \MakeUppercase{\imprimirprogramacapa}\par}
+
+      \vspace{3.0cm}
+
+      \noindent\makebox[\linewidth][r]{%
+        \begingroup
+        \setlength{\fboxsep}{0.38cm}%
+        \colorbox{fambcover}{%
+          \begin{minipage}{9.55cm}
+            \color{white}
+            \noindent
+            \begin{minipage}[c]{0.14cm}
+              \color{fambcoversecondary}\rule{2.2pt}{4.0cm}
+            \end{minipage}%
+            \hspace{0.26cm}%
+            \begin{minipage}[c]{8.85cm}
+              \raggedright
+              \hyphenpenalty=10000
+              \exhyphenpenalty=10000
+              {\footnotesize\bfseries
+                \MakeUppercase{Tese de Doutorado}\par}
+              \vspace{0.12cm}
+              {\color{fambcoveryellow}\rule{1.15cm}{1.2pt}}\par
+              \vspace{0.24cm}
+              {\fontsize{14pt}{15.6pt}\selectfont\bfseries
+                \MakeUppercase{\imprimirtitulo}\par}
+            \end{minipage}
+          \end{minipage}%
+        }%
+        \endgroup
+        \hspace*{-2cm}%
+      }\par
+
       \vfill
 
-      \MakeUppercase{\imprimirlocal}\par
-      \imprimirdata
-    \end{center}
+      \begin{center}
+        {\normalsize\MakeUppercase{\imprimirautor}}\par
+
+        \vfill
+
+        {\small\MakeUppercase{\imprimirlocal}, SP\par
+        \imprimirdata\par}
+      \end{center}
+    \end{SingleSpace}
   \end{capa}
 }
 
