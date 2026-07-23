@@ -160,10 +160,24 @@
   \setcounter{page}{0}%
   \begin{capa}%
     \begin{center}
-      \begin{SingleSpace}
-        \MakeUppercase{\imprimirinstituicao}\par
-        \MakeUppercase{\imprimirprograma}\par
-      \end{SingleSpace}
+      \noindent
+      \begin{minipage}[c]{0.17\textwidth}
+        \raggedright
+        \includegraphics[
+          width=2.4cm,
+          trim={30 120 20 120},
+          clip
+        ]{lib/usp-logo.png}
+      \end{minipage}%
+      \hfill
+      \begin{minipage}[c]{0.79\textwidth}
+        \begin{SingleSpace}
+          \raggedright\footnotesize
+          \MakeUppercase{\imprimirinstituicao}\par
+          \vspace{2pt}
+          \MakeUppercase{\imprimirprograma}\par
+        \end{SingleSpace}
+      \end{minipage}
 
       \vspace{8cm}
       {\large\bfseries\MakeUppercase{\imprimirtitulo}}\par
