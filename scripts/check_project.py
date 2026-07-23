@@ -20,9 +20,11 @@ GRAPHIC_DIRS = [
     ROOT / "figuras" / "gerais",
     ROOT / "figuras" / "cap04",
     ROOT / "figuras" / "cap05",
+    ROOT / "figuras" / "cap05" / "completas",
     ROOT / "figuras" / "cap06",
     ROOT / "figuras" / "cap07",
     ROOT / "figuras" / "cap08",
+    ROOT / "figuras" / "apendice-cap05",
 ]
 GRAPHIC_EXTENSIONS = (".pdf", ".png", ".jpg", ".jpeg")
 

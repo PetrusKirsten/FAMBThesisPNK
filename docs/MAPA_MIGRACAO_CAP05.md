@@ -21,8 +21,10 @@ para os modelos celulares devem responder ao fio condutor da tese.
 4. `Monografia EQ - Petrus N Kirsten(2).pdf`: fonte histórica para recuperar
    decisões metodológicas, conferir a evolução da análise e identificar
    divergências.
-5. Dados brutos, scripts e caderno experimental: autoridade final quando as
-   fontes acima forem divergentes.
+5. Dados brutos, scripts e caderno experimental: fontes de verificação quando
+   houver uma possível inconsistência técnica. Durante a migração, a versão do
+   artigo submetido deve ser preservada; qualquer alteração posterior precisa
+   ser registrada e aplicada de forma consistente ao manuscrito e à tese.
 
 ## Mapa seção original → seção da tese
 
@@ -57,10 +59,15 @@ para os modelos celulares devem responder ao fio condutor da tese.
 | Figura 8 | Raman/topologia | Relacionar tamanho, circularidade, fragmentação e interpenetração de domínios |
 | Figura 9 | Integração | Mostrar o compromisso multivariado entre requisitos concorrentes |
 
-As figuras suplementares permanecem como candidatas a apêndice. A exceção é
-o screening qualitativo, que pode ser incorporado ao corpo do capítulo se a
-transição entre os capítulos 4 e 5 exigir demonstrar visualmente por que 10%
-de St foi selecionado.
+As figuras suplementares foram distribuídas em duas camadas. O corpo do
+capítulo contém o screening qualitativo e reológico, as curvas completas das
+varreduras de frequência, da tixotropia, do escoamento e da compressão
+cíclica, as fotografias originais após a falha, os espectros Raman completos e
+a PCA. O Apêndice~A reúne espectros dos precursores, análise Raman univariada,
+classificação pixel a pixel, mapas de intensidade total, funções de
+desejabilidade e o conjunto completo dos radares. Essa distribuição preserva
+a sequência dado experimental--parâmetro extraído--interpretação sem
+transformar o corpo principal em catálogo de verificações confirmatórias.
 
 ## Divergências que exigem verificação
 
@@ -72,8 +79,10 @@ de St foi selecionado.
 - O manuscrito apresenta
   \(\tau(t)=\tau_e+(\tau_0-\tau_e)\exp(-tT)\), mas continua descrevendo
   \(T\) como constante de tempo e a Figura 3 o expressa em segundos.
-- A forma dimensionalmente coerente é \(\exp(-t/T)\).
-- **Ação:** conferir o script final de ajuste e padronizar símbolo, equação,
+- A forma dimensionalmente coerente parece ser \(\exp(-t/T)\), mas essa
+  inferência não deve substituir silenciosamente a versão submetida.
+- **Decisão de migração:** manter \(\exp(-tT)\), conforme o artigo, e conferir
+  o script final antes de qualquer correção conjunta de símbolo, equação,
   legenda e unidade.
 
 ### VERIFY-C05-02 — modelo de degradação na compressão cíclica
@@ -86,15 +95,17 @@ de St foi selecionado.
   dimensionalmente coerente é \(\exp(-N/\lambda)\); se representa uma taxa,
   a unidade deveria ser ciclo\(^{-1}\) e os valores não seriam compatíveis
   com o gráfico.
-- **Ação:** conferir o script final de ajuste antes de congelar a equação.
+- **Decisão de migração:** manter \(\exp(-N\lambda)\), conforme o artigo, e
+  conferir o script final antes de qualquer correção conjunta da equação, da
+  definição e da unidade.
 
 ### VERIFY-C05-03 — tempo de armazenamento antes do ensaio mecânico
 
 - A Seção 2.1 do manuscrito registra 36 h para os ensaios mecânicos.
 - A Seção 2.4 do manuscrito registra 42 h.
 - A monografia registra 42 h.
-- **Ação:** confirmar no protocolo/caderno; adotar provisoriamente 42 h no
-  rascunho.
+- **Resolução informada pelo autor em 2026-07-23:** o armazenamento mecânico
+  foi de 36 h. Esse valor foi adotado no capítulo.
 
 ### VERIFY-C05-04 — duração do cisalhamento constante
 
@@ -108,8 +119,8 @@ de St foi selecionado.
 - A monografia descreve média ± erro-padrão, testes t e ANOVA/Tukey.
 - O manuscrito descreve média ± desvio-padrão, ao menos três réplicas e
   ANOVA/Tukey.
-- **Ação:** usar a versão submetida e conferir se as barras das figuras finais
-  são desvio-padrão.
+- **Resolução informada pelo autor em 2026-07-23:** todas as barras das figuras
+  finais representam desvio-padrão. A versão submetida foi mantida.
 
 ## Conteúdo da monografia que não deve ser migrado automaticamente
 

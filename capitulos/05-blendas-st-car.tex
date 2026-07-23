@@ -96,8 +96,7 @@ análises principais é apresentada na Tabela~\ref{tab:cap05-formulacoes}.
     St+iCar   & iCar, 1  & 0, 7, 14 e 21 \\
     \bottomrule
   \end{tabular}
-  \Fonte{Elaborada pelo autor a partir da matriz experimental do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{table}
 
 \subsection{Preparação e screening das blendas}
@@ -171,8 +170,7 @@ amostra (Figura~\ref{fig:cap05-protocolos}a):
   cisalhamento, o escoamento e a recuperação da mesma amostra. (b) Sequência de
   compressão cíclica e compressão uniaxial até grandes deformações.}
   \label{fig:cap05-protocolos}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 A dependência do módulo de armazenamento com a frequência foi descrita pela
@@ -186,18 +184,20 @@ lei de potência
 \noindent em que $G'_0$ representa o módulo de armazenamento na frequência de
 referência e $n'$ quantifica a dependência de $G'$ com a frequência.
 
-O decaimento da tensão durante o cisalhamento constante foi descrito,
-provisoriamente, por
+O decaimento da tensão durante o cisalhamento constante foi descrito, conforme
+a parametrização apresentada no manuscrito submetido, por
 
 \begin{equation}
-  \tau(t)=\tau_e+(\tau_0-\tau_e)\exp\left(-\frac{t}{T}\right),
+  \tau(t)=\tau_e+(\tau_0-\tau_e)\exp\left(-tT\right),
   \label{eq:cap05-decaimento}
 \end{equation}
 
 \noindent em que $\tau_0$ e $\tau_e$ são as tensões inicial e de equilíbrio,
-respectivamente, e $T$ é a escala característica de ruptura estrutural.
-\TODO{VERIFY-C05-01: conferir no script final se a parametrização empregada foi
-$\exp(-t/T)$ e padronizar símbolo e unidade.}
+respectivamente, e $T$ é a constante característica associada à ruptura
+estrutural. \TODO{VERIFY-C05-01: a forma $\exp(-tT)$ foi preservada conforme o
+artigo submetido. Conferir no script final a parametrização efetivamente
+ajustada e, se necessário, corrigir conjuntamente equação, definição e unidade
+em uma revisão posterior do manuscrito e da tese.}
 
 As curvas de escoamento foram ajustadas pelo modelo de
 Herschel--Bulkley:
@@ -221,11 +221,12 @@ calculada por
 \subsection{Compressão oscilatória, carregamento cíclico e falha}
 \label{sec:cap05-compressao}
 
-Os ensaios mecânicos foram conduzidos a 37~\textcelsius. As amostras foram
-submetidas a 30 ciclos compressivos, com deformação de 7\% da altura inicial e
-frequência de 0,5~Hz (Figura~\ref{fig:cap05-protocolos}b). A amplitude foi
-selecionada com base em deformações reportadas para a cartilagem do joelho
-durante carregamento dinâmico
+As amostras destinadas aos ensaios mecânicos foram armazenadas por 36~h antes
+da caracterização. Os ensaios foram conduzidos a 37~\textcelsius. As amostras
+foram submetidas a 30 ciclos compressivos, com deformação de 7\% da altura
+inicial e frequência de 0,5~Hz (Figura~\ref{fig:cap05-protocolos}b). A
+amplitude foi selecionada com base em deformações reportadas para a cartilagem
+do joelho durante carregamento dinâmico
 \cite{sutter2015vivo,boocock2009short,harkey2017ultrasonographic}. Na sequência,
 as mesmas amostras foram comprimidas até 100\% de deformação, a 0,5~mm\,s$^{-1}$,
 para caracterizar deformabilidade e falha macroscópica. A tensão de engenharia
@@ -233,23 +234,21 @@ foi calculada pela razão entre força e área transversal inicial. O módulo
 compressivo aparente foi obtido por regressão linear no intervalo inicial de
 2--15\% de deformação.
 
-O decaimento da tensão de pico ao longo dos ciclos foi descrito,
-provisoriamente, por
+O decaimento da tensão de pico ao longo dos ciclos foi descrito, conforme a
+parametrização apresentada no manuscrito submetido, por
 
 \begin{equation}
   \sigma(N)=\sigma_e+(\sigma_0-\sigma_e)
-  \exp\left(-\frac{N}{\lambda}\right),
+  \exp\left(-N\lambda\right),
   \label{eq:cap05-ciclos}
 \end{equation}
 
 \noindent em que $\sigma_0$ é a tensão de pico inicial, $\sigma_e$ é a tensão
-de equilíbrio e $\lambda$ representa uma escala característica expressa em
-ciclos. \TODO{VERIFY-C05-02: confirmar no script se $\lambda$ é uma escala em
-ciclos, como indica a figura, ou uma taxa em ciclo$^{-1}$.}
-
-\TODO{VERIFY-C05-03: confirmar se o armazenamento anterior aos ensaios
-mecânicos foi de 42~h. A Seção 2.1 do manuscrito registra 36~h; a Seção 2.4 e a
-monografia registram 42~h.}
+de equilíbrio e $\lambda$ representa a constante característica de decaimento
+da resposta mecânica. \TODO{VERIFY-C05-02: a forma $\exp(-N\lambda)$ foi
+preservada conforme o artigo submetido. Conferir no script final se $\lambda$
+foi ajustado como taxa por ciclo e padronizar posteriormente sua unidade em
+texto, figura e tabela de símbolos.}
 
 \subsection{Espectroscopia e imageamento Raman}
 \label{sec:cap05-raman}
@@ -310,8 +309,6 @@ separadamente em cada réplica antes do cálculo das estatísticas descritivas.
 Os resultados são apresentados como média $\pm$ desvio-padrão de ao menos três
 réplicas independentes. Quando aplicável, as formulações foram comparadas por
 ANOVA de uma via seguida do teste de Tukey, adotando-se $p<0{,}05$.
-\TODO{VERIFY-C05-05: confirmar nos scripts finais que todas as barras das
-figuras principais representam desvio-padrão, e não erro-padrão.}
 
 \section{Resultados e discussão}
 \label{sec:cap05-resultados}
@@ -329,8 +326,43 @@ de 21~mM. A partir desses resultados, 0, 7, 14 e 21~mM foram selecionados para
 as blendas. O conjunto incluiu, assim, a condição sem sal e níveis que
 abrangeram a região de maior reforço das duas carragenanas.
 
+\begin{figure}[p]
+  \centering
+  \begin{minipage}[c]{0.55\textwidth}
+    \centering
+    \textbf{(a)}\par\smallskip
+    \includegraphics[width=\linewidth]{fig05-10-screening-inversao.png}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.39\textwidth}
+    \centering
+    \textbf{(b)}\par\smallskip
+    \includegraphics[width=\linewidth]{fig05-11-screening-seringabilidade.png}
+  \end{minipage}
+  \caption[Screening qualitativo das formulações St--Car.]
+  {Screening qualitativo das formulações. (a) Teste de inversão de frasco
+  para hidrogéis com 5 e 10\% de St, na ausência ou presença de kCar e iCar.
+  (b) Avaliação visual da extrusão e da coesão após passagem pela seringa.
+  As formulações com 10\% de St apresentaram autossustentação, extrusão
+  contínua e retenção da forma.}
+  \label{fig:cap05-screening-qualitativo}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=0.95\textwidth]{fig05-12-screening-cacl2.png}
+  \caption[Screening reológico das carragenanas puras.]
+  {Módulo de armazenamento ($G'$) dos hidrogéis contendo 1\% de (a) kCar e
+  (b) iCar em função da concentração de CaCl$_2$. O máximo observado para
+  kCar em 14~mM e a estabilização progressiva de iCar até aproximadamente
+  21~mM orientaram a seleção das concentrações empregadas nas blendas.}
+  \label{fig:cap05-screening-cacl2}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
 O estado inicial das redes foi caracterizado antes do cisalhamento
-(Figura~\ref{fig:cap05-visco-inicial}). Todas as formulações apresentaram
+(Figuras~\ref{fig:cap05-varreduras-completas} e
+\ref{fig:cap05-visco-inicial}). Todas as formulações apresentaram
 predomínio elástico, com $G'>G''$ ao longo da faixa de frequência. Os géis de St
 permaneceram na ordem de $10^3$~Pa e variaram pouco com a concentração de
 CaCl$_2$, comportamento compatível com a ausência de zonas de junção sulfatadas
@@ -341,18 +373,39 @@ St+iCar apresentaram aumento progressivo de $G'_0$, partindo da ordem de
 $10^3$~Pa e ultrapassando $2\times10^3$~Pa, acompanhado de menor dependência
 com a frequência.
 
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-13-varreduras-frequencia.png}
+  \caption[Varreduras completas de frequência antes e após o cisalhamento.]
+  {Varreduras oscilatórias completas de frequência para St, St+kCar e
+  St+iCar, nas diferentes concentrações de CaCl$_2$. (a--c) Estado
+  viscoelástico inicial. (d--f) Resposta após o cisalhamento, a curva de fluxo
+  e o período de repouso. Símbolos preenchidos e vazios representam $G'$ e
+  $G''$, respectivamente.}
+  \label{fig:cap05-varreduras-completas}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=\textwidth]{fig05-02-viscoelasticidade-inicial.png}
+  \begin{minipage}[c]{0.48\textwidth}
+    \centering
+    \textbf{(a)}\par\smallskip
+    \includegraphics[width=\linewidth,trim=1380bp 0 1030bp 82bp,clip]
+      {fig05-02-viscoelasticidade-inicial.png}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.48\textwidth}
+    \centering
+    \textbf{(b)}\par\smallskip
+    \includegraphics[width=\linewidth,trim=2320bp 0 0 82bp,clip]
+      {fig05-02-viscoelasticidade-inicial.png}
+  \end{minipage}
   \caption[Estado viscoelástico inicial das redes St--Car.]
   {Estado viscoelástico das redes St--Car antes do cisalhamento.
-  (a) Varreduras de frequência representativas para 14~mM de CaCl$_2$;
-  símbolos preenchidos e vazios representam $G'$ e $G''$, respectivamente.
-  (b) Módulo de armazenamento de referência ($G'_0$). (c) Expoente de
+  (a) Módulo de armazenamento de referência ($G'_0$). (b) Expoente de
   frequência ($n'$) obtido pela Equação~\ref{eq:cap05-powerlaw}.}
   \label{fig:cap05-visco-inicial}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 A resposta de kCar indica uma janela de associação iônica na qual a formação e
@@ -377,6 +430,19 @@ processo. A tensão inicial $\tau_0$ quantifica a resistência ao início do
 escoamento; $T$ descreve a escala temporal de ruptura; e $\tau_e$ representa a
 resistência residual após a reorganização sob fluxo persistente.
 
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-14-tixotropia.png}
+  \caption[Perfis completos de tensão durante cisalhamento constante.]
+  {Perfis completos de tensão de cisalhamento em função do tempo durante o
+  cisalhamento constante a 300~s$^{-1}$ por 180~s para (a) St, (b) St+kCar e
+  (c) St+iCar nas diferentes concentrações de CaCl$_2$. As curvas mostram
+  diretamente o decaimento empregado na obtenção de $\tau_0$, $T$ e
+  $\tau_e$.}
+  \label{fig:cap05-tixotropia-completa}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
 \begin{figure}[htbp]
   \centering
   \includegraphics[width=\textwidth]{fig05-03-ruptura-cisalhamento.png}
@@ -386,8 +452,7 @@ resistência residual após a reorganização sob fluxo persistente.
   equilíbrio $\tau_e$ para St, St+kCar e St+iCar em função da concentração de
   CaCl$_2$.}
   \label{fig:cap05-ruptura-cisalhamento}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 As blendas St+kCar apresentaram os maiores valores de $\tau_0$ em 7 e 14~mM,
@@ -410,7 +475,22 @@ pouca tensão no regime de fluxo.
 
 As curvas obtidas durante a redução escalonada da taxa de cisalhamento foram
 ajustadas pelo modelo de Herschel--Bulkley
-(Figura~\ref{fig:cap05-herschel-bulkley}). Os géis de St apresentaram
+(Figuras~\ref{fig:cap05-fluxo-completo} e
+\ref{fig:cap05-herschel-bulkley}).
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-15-curvas-fluxo.png}
+  \caption[Curvas completas de tensão em função da taxa de cisalhamento.]
+  {Curvas completas de tensão de cisalhamento em função da taxa de
+  cisalhamento para (a) St, (b) St+kCar e (c) St+iCar nas diferentes
+  concentrações de CaCl$_2$. As linhas representam os ajustes pelo modelo de
+  Herschel--Bulkley empregados na obtenção de $\tau_y$, $K$ e $n$.}
+  \label{fig:cap05-fluxo-completo}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
+Os géis de St apresentaram
 $\tau_y$ baixo, aproximadamente 10--35~Pa, e pseudoplasticidade moderada
 ($n\approx0{,}5$). St+kCar atingiu $\tau_y$ próximo de 110~Pa em 14~mM, mas
 apresentou valores de $n$ de até aproximadamente 0,75, revelando menor
@@ -429,8 +509,7 @@ favorável à extrusão.
   $\tau_y$. (c) Índice de consistência $K$. (d) Índice de comportamento de
   fluxo $n$.}
   \label{fig:cap05-herschel-bulkley}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 Esses resultados expõem um compromisso que não seria identificado apenas por
@@ -447,7 +526,8 @@ reticulação.
 
 Após o cisalhamento constante, a curva de fluxo e 3~min de repouso, todas as
 formulações apresentaram $G'_0$ inferior ao valor inicial
-(Figura~\ref{fig:cap05-recuperacao}). O grau de perda, entretanto, foi
+(Figuras~\ref{fig:cap05-varreduras-completas}d--f e
+\ref{fig:cap05-recuperacao}). O grau de perda, entretanto, foi
 fortemente dependente da composição. Os géis de St recuperaram menos de 30\%
 do módulo inicial, indicando que os entrelaçamentos da fase contínua rica em
 amilose não restabeleceram, no intervalo do experimento, a conectividade
@@ -462,8 +542,7 @@ anterior ao cisalhamento.
   $G'_0$. (c) Representação conceitual da ruptura e reorganização das redes de
   St, St+kCar e St+iCar.}
   \label{fig:cap05-recuperacao}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 A kCar elevou consideravelmente o $G'_0$ antes do cisalhamento, mas não
@@ -500,6 +579,18 @@ intermediárias de CaCl$_2$. O reforço iônico aumentou, portanto, a carga
 suportada no início e após a estabilização do ciclo, mas a resposta continuou
 sensível à fadiga.
 
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-16-compressao-ciclica.png}
+  \caption[Curvas completas de tensão de pico durante a compressão cíclica.]
+  {Evolução completa da tensão compressiva de pico ao longo de 30 ciclos a
+  0,5~Hz e 7\% de deformação para (a) St, (b) St+kCar e (c) St+iCar. Esses
+  perfis foram empregados na obtenção de $\sigma_0$, $\lambda$ e
+  $\sigma_e$.}
+  \label{fig:cap05-compressao-ciclica-completa}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
 \begin{figure}[htbp]
   \centering
   \includegraphics[width=\textwidth]{fig05-06-compressao-ciclica.png}
@@ -509,8 +600,7 @@ sensível à fadiga.
   $\sigma_0$. (c) Escala característica $\lambda$ da perda de tensão.
   (d) Tensão de equilíbrio $\sigma_e$.}
   \label{fig:cap05-compressao-ciclica}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 St+iCar apresentou valores intermediários de $\sigma_0$ e $\sigma_e$ e os
@@ -518,13 +608,12 @@ menores valores do parâmetro ajustado $\lambda$ em grande parte das condições
 Em 14~mM, $\lambda$ ficou na faixa de aproximadamente 2--5 ciclos, inferior
 aos valores observados para St e St+kCar na mesma representação; em 21~mM, os
 grupos convergiram. A direção física associada a essa diferença não é
-consolidada nesta versão, porque a equação registrada no manuscrito e a
-unidade apresentada na figura correspondem a parametrizações distintas
-(Equação~\ref{eq:cap05-ciclos}). Até a conferência do script, $\lambda$ é
-tratado apenas como descritor do ajuste, e a estabilidade cíclica deve ser
-interpretada prioritariamente pelas curvas experimentais e pela retenção de
-tensão. Conceitualmente, redes com ligações físicas reversíveis podem retardar
-a evolução do dano por reorganizarem contatos durante o carregamento
+consolidada nesta versão até a conferência do script final de ajuste. Por esse
+motivo, $\lambda$ é tratado como descritor comparativo do decaimento registrado
+no manuscrito, enquanto a estabilidade cíclica é interpretada também pelas
+curvas experimentais e pela retenção de tensão. Conceitualmente, redes com
+ligações físicas reversíveis podem retardar a evolução do dano por
+reorganizarem contatos durante o carregamento
 \cite{bai2019fatigue,bao2023rapid}.
 
 Os ensaios até 100\% de deformação revelaram mecanismos de falha coerentes com
@@ -548,8 +637,20 @@ de trincas.
   (d) Módulo compressivo aparente calculado entre 2 e 15\% de deformação.
   (e) Deformação na ruptura.}
   \label{fig:cap05-falha-compressiva}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig05-17-fotografias-falha.png}
+  \caption[Fotografias dos hidrogéis após falha compressiva.]
+  {Fotografias experimentais dos hidrogéis contendo 14~mM de CaCl$_2$ após
+  compressão uniaxial até a falha: (a) St, (b) St+kCar e (c) St+iCar. As
+  imagens documentam, respectivamente, fragmentação progressiva, fratura
+  localizada e deformação mais distribuída, e constituíram a referência
+  direta para os destaques da Figura~\ref{fig:cap05-falha-compressiva}.}
+  \label{fig:cap05-fotografias-falha}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 As blendas St+iCar ocuparam uma região intermediária: os módulos aparentes
@@ -564,6 +665,8 @@ não precisa reproduzir imediatamente a rigidez em MPa da cartilagem madura
 \cite{hashemiafzal2025advancements,gubert2026osteochondral}. Os módulos em kPa
 obtidos aqui posicionam as blendas como matrizes transitórias, conformáveis e
 hidratadas, e não como substitutos imediatos para suporte integral de carga.
+
+\FloatBarrier
 
 \subsection{Modulação dependente de cálcio e da arquitetura da carragenana}
 \label{sec:cap05-calcio}
@@ -605,6 +708,43 @@ auxiliou a separação entre kCar e iCar. A análise espectral sustentou, assim,
 que a identidade da Car governou a organização molecular e que o íon ajustou
 essa arquitetura.
 
+\begin{figure}[p]
+  \centering
+  \includegraphics[height=0.76\textheight,keepaspectratio]{fig05-18-espectros-raman.png}
+  \caption[Espectros Raman completos das formulações St--Car.]
+  {Espectros Raman completos das formulações nas diferentes concentrações de
+  CaCl$_2$: (a) St, (b) St+kCar e (c) St+iCar. Os espectros foram adquiridos
+  entre 315 e 1785~cm$^{-1}$ e mostram a preservação das principais bandas
+  vibracionais dos polissacarídeos após o preparo dos hidrogéis.}
+  \label{fig:cap05-espectros-raman-completos}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[c]{0.42\textwidth}
+    \centering
+    \textbf{(a)}\par\smallskip
+    \includegraphics[width=\linewidth]{fig05-19-pca-scores.png}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.54\textwidth}
+    \centering
+    \textbf{(b)}\par\smallskip
+    \includegraphics[width=\linewidth]{fig05-20-pca-loading-pc1.png}
+    \medskip
+
+    \textbf{(c)}\par\smallskip
+    \includegraphics[width=\linewidth]{fig05-21-pca-loading-pc2.png}
+  \end{minipage}
+  \caption[PCA dos espectros Raman das formulações St--Car.]
+  {Análise de componentes principais dos espectros Raman. (a) Gráfico de
+  scores de PC1 e PC2, mostrando a separação entre St, St+kCar e St+iCar.
+  (b--c) Loadings de PC1 e PC2, com destaque para as bandas que mais
+  contribuíram para a variância espectral.}
+  \label{fig:cap05-pca-raman}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
 O imageamento forneceu a ligação espacial que faltava aos espectros médios
 (Figura~\ref{fig:cap05-raman-topologia}). Nos géis de St, os domínios
 apresentaram circularidade mediana próxima de 0,97--1,00 e área mediana em
@@ -627,8 +767,7 @@ favorecendo estruturas mais extensas e irregulares.
   dos domínios de Car. (g) Co-localização entre os polímeros como descritor de
   interpenetração.}
   \label{fig:cap05-raman-topologia}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 Em 14~mM de CaCl$_2$, St+kCar apresentou menor interpenetração e maior número
@@ -657,6 +796,8 @@ topologia espacial com maior sobreposição e continuidade entre domínios de St
 e Car. Essa distinção evita atribuir ao imageamento uma resolução molecular que
 o método não possui.
 
+\FloatBarrier
+
 \subsection{Integração estrutura--topologia--desempenho}
 \label{sec:cap05-integracao}
 
@@ -680,8 +821,7 @@ adaptabilidade.
   pontuações são comparativas e dependem das funções de desejabilidade
   definidas para este estudo.}
   \label{fig:cap05-desejabilidade}
-  \Fonte{Elaborada pelo autor; adaptada do manuscrito
-  CARBPOL-D-26-04285.}
+  \Fonte{Elaborada pelo autor.}
 \end{figure}
 
 St+iCar apresentou o polígono mais expandido e equilibrado. A formulação não
@@ -700,6 +840,8 @@ encadeamento, a melhor resposta não emerge da maximização da densidade de
 junções, mas da formação de uma arquitetura contínua com interações
 suficientemente fortes para sustentar a forma e suficientemente reversíveis
 para permitir reorganização.
+
+\FloatBarrier
 
 \section{Conclusão parcial e transição para os modelos celulares}
 \label{sec:cap05-conclusao}
@@ -732,3 +874,5 @@ biológica direta das formulações St--Car aqui caracterizadas. A eventual
 integração entre desempenho físico e resposta celular dependerá de ensaios
 futuros realizados com as próprias blendas e de uma formulação compatível com
 condições de cultura e aplicação.
+
+\FloatBarrier

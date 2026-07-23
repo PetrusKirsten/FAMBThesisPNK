@@ -12,8 +12,10 @@
 | 2026-07-21 | Manter PDFs de referência e dados brutos fora do GitHub | Reduz peso, duplicação, risco de copyright e exposição de dados | Inventário registra localização e função de cada fonte | Sim, por exceção documentada | `.gitignore`; inventário |
 | 2026-07-21 | Adotar 3 cm nas margens superior/esquerda e 2 cm nas inferior/direita | Atualizar o template para as diretrizes da versão digital | Modificação em `fambthesis.sty` | Sim | Configuração LaTeX |
 | 2026-07-21 | Meta operacional: versão integral defensável em setembro de 2026 | Viabilizar depósito e defesa a partir de outubro, se necessário | Prioridade em consolidação e escrita, não novos braços | Sim | Cronograma |
+| 2026-07-23 | Preservar o artigo submetido como fonte canônica do Capítulo 5 | O manuscrito contém as equações, nomenclaturas, resultados e interpretações mais recentes | Divergências com a monografia ou possíveis inconsistências técnicas permanecem sinalizadas, sem correção silenciosa durante a migração | Sim, após conferência dos scripts e correção coordenada | Manuscrito CARBPOL-D-26-04285; mapa de migração do Capítulo 5 |
+| 2026-07-23 | Distribuir os resultados completos do SI entre corpo e apêndice | A tese deve expor os dados experimentais que originaram os parâmetros sem interromper a narrativa com todas as verificações confirmatórias | Curvas completas essenciais entram antes das figuras sintéticas; Raman complementar e radares completos ficam no Apêndice A | Sim | Capítulo 5; material suplementar CARBPOL-D-26-04285; Apêndice A |
+| 2026-07-23 | Adotar 36 h de armazenamento antes dos ensaios mecânicos e desvio-padrão nas barras | Confirmações fornecidas pelo autor após comparação entre artigo e monografia | Resolve VERIFY-C05-03 e VERIFY-C05-05 no texto e no mapa de migração | Sim, mediante nova evidência experimental | Capítulo 5; mapa de migração |
 
 ## Como registrar novas decisões
 
 Uma decisão deve entrar aqui quando alterar escopo, interpretação, estrutura, método, prioridade ou documentação. Correções editoriais rotineiras não precisam ser registradas.
-

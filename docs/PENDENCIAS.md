@@ -4,7 +4,7 @@ Atualizado inicialmente em 2026-07-21. Datas devem ser revisadas após a primeir
 
 | ID | Tema | Pergunta ou pendência | Categoria | Prioridade | Responsável | Prazo | Status | Próxima ação | Evidência necessária |
 |---|---|---|---|---|---|---|---|---|---|
-| LAT-01 | LaTeX | Validar compilação limpa em Windows/MiKTeX | LaTeX | Alta | Petrus | 2026-07-27 | Não iniciado | Descompactar e executar `latexmk -pdf main.tex` | PDF e log sem erro fatal |
+| LAT-01 | LaTeX | Validar compilação limpa em Windows/MiKTeX | LaTeX | Alta | Petrus | 2026-07-27 | Concluído | Manter compilação como etapa de verificação após alterações relevantes | PDF gerado com sucesso no Windows/MiKTeX em 2026-07-23 |
 | ADM-01 | Depósito | Confirmar antecedência entre depósito, banca e defesa | Documentação | Crítica | Petrus | 2026-07-31 | Não iniciado | Consultar a secretaria do FAMB | Resposta por e-mail ou regulamento vigente |
 | ADM-02 | Formatação | Confirmar redação oficial do preâmbulo e título concedido | Documentação | Alta | Petrus | 2026-08-07 | Não iniciado | Enviar capa/folha de rosto à secretaria | Modelo ou confirmação formal |
 | DOC-01 | Fontes | Preservar carta/número de submissão do manuscrito | Documentação | Crítica | Petrus | 2026-07-31 | Em andamento | Arquivar comprovante do CARBPOL-D-26-04285 | Carta ou e-mail oficial |
