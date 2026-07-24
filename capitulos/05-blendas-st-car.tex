@@ -194,10 +194,7 @@ a parametrização apresentada no manuscrito submetido, por
 
 \noindent em que $\tau_0$ e $\tau_e$ são as tensões inicial e de equilíbrio,
 respectivamente, e $T$ é a constante característica associada à ruptura
-estrutural. \TODO{VERIFY-C05-01: a forma $\exp(-tT)$ foi preservada conforme o
-artigo submetido. Conferir no script final a parametrização efetivamente
-ajustada e, se necessário, corrigir conjuntamente equação, definição e unidade
-em uma revisão posterior do manuscrito e da tese.}
+estrutural.
 
 As curvas de escoamento foram ajustadas pelo modelo de
 Herschel--Bulkley:
@@ -214,7 +211,7 @@ calculada por
 
 \begin{equation}
   \text{Recuperação de }G'(\%)=
-  100\frac{G'_{0,\text{pós}}}{G'_{0,\text{pré}}}.
+  100\cdot\frac{G'_{0,\text{pós}}}{G'_{0,\text{pré}}}.
   \label{eq:cap05-recuperacao}
 \end{equation}
 
@@ -245,10 +242,7 @@ parametrização apresentada no manuscrito submetido, por
 
 \noindent em que $\sigma_0$ é a tensão de pico inicial, $\sigma_e$ é a tensão
 de equilíbrio e $\lambda$ representa a constante característica de decaimento
-da resposta mecânica. \TODO{VERIFY-C05-02: a forma $\exp(-N\lambda)$ foi
-preservada conforme o artigo submetido. Conferir no script final se $\lambda$
-foi ajustado como taxa por ciclo e padronizar posteriormente sua unidade em
-texto, figura e tabela de símbolos.}
+da resposta mecânica.
 
 \subsection{Espectroscopia e imageamento Raman}
 \label{sec:cap05-raman}
@@ -350,7 +344,7 @@ abrangeram a região de maior reforço das duas carragenanas.
 
 \begin{figure}[p]
   \centering
-  \includegraphics[width=0.95\textwidth]{fig05-12-screening-cacl2.png}
+  \includegraphics[width=0.75\textwidth]{fig05-12-screening-cacl2.png}
   \caption[Screening reológico das carragenanas puras.]
   {Módulo de armazenamento ($G'$) dos hidrogéis contendo 1\% de (a) kCar e
   (b) iCar em função da concentração de CaCl$_2$. O máximo observado para
@@ -388,18 +382,8 @@ com a frequência.
 
 \begin{figure}[htbp]
   \centering
-  \begin{minipage}[c]{0.48\textwidth}
-    \centering
-    \textbf{(a)}\par\smallskip
-    \includegraphics[width=\linewidth,trim=1380bp 0 1030bp 82bp,clip]
-      {fig05-02-viscoelasticidade-inicial.png}
-  \end{minipage}\hfill
-  \begin{minipage}[c]{0.48\textwidth}
-    \centering
-    \textbf{(b)}\par\smallskip
-    \includegraphics[width=\linewidth,trim=2320bp 0 0 82bp,clip]
-      {fig05-02-viscoelasticidade-inicial.png}
-  \end{minipage}
+  \includegraphics[width=0.75\linewidth]
+    {fig05-02-viscoelasticidade-inicial.png}
   \caption[Estado viscoelástico inicial das redes St--Car.]
   {Estado viscoelástico das redes St--Car antes do cisalhamento.
   (a) Módulo de armazenamento de referência ($G'_0$). (b) Expoente de
@@ -629,7 +613,7 @@ de trincas.
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=\textwidth]{fig05-07-falha-compressiva.png}
+  \includegraphics[width=0.85\textwidth]{fig05-07-falha-compressiva.png}
   \caption[Resposta e falha sob compressão uniaxial.]
   {Resposta mecânica e padrões macroscópicos de falha sob compressão
   uniaxial. (a--c) Curvas tensão--deformação de St, St+kCar e St+iCar; os
@@ -642,7 +626,7 @@ de trincas.
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=\textwidth]{fig05-17-fotografias-falha.png}
+  \includegraphics[width=0.875\textwidth]{fig05-17-fotografias-falha.png}
   \caption[Fotografias dos hidrogéis após falha compressiva.]
   {Fotografias experimentais dos hidrogéis contendo 14~mM de CaCl$_2$ após
   compressão uniaxial até a falha: (a) St, (b) St+kCar e (c) St+iCar. As
@@ -694,6 +678,18 @@ produziu uma rede menos rígida, porém mais capaz de reorganização. A
 concentração de CaCl$_2$ modulou a intensidade dessas tendências, mas não
 inverteu a resposta característica de cada arquitetura.
 
+\begin{figure}[p]
+  \centering
+  \includegraphics[height=0.76\textheight,keepaspectratio]{fig05-18-espectros-raman.png}
+  \caption[Espectros Raman completos das formulações St--Car.]
+  {Espectros Raman completos das formulações nas diferentes concentrações de
+  CaCl$_2$: (a) St, (b) St+kCar e (c) St+iCar. Os espectros foram adquiridos
+  entre 315 e 1785~cm$^{-1}$ e mostram a preservação das principais bandas
+  vibracionais dos polissacarídeos após o preparo dos hidrogéis.}
+  \label{fig:cap05-espectros-raman-completos}
+  \Fonte{Elaborada pelo autor.}
+\end{figure}
+
 \subsection{Organização molecular, PCA e topologia das interações}
 \label{sec:cap05-topologia}
 
@@ -707,18 +703,6 @@ amostras dentro de cada grupo. Contribuições próximas de 478, 851 e
 auxiliou a separação entre kCar e iCar. A análise espectral sustentou, assim,
 que a identidade da Car governou a organização molecular e que o íon ajustou
 essa arquitetura.
-
-\begin{figure}[p]
-  \centering
-  \includegraphics[height=0.76\textheight,keepaspectratio]{fig05-18-espectros-raman.png}
-  \caption[Espectros Raman completos das formulações St--Car.]
-  {Espectros Raman completos das formulações nas diferentes concentrações de
-  CaCl$_2$: (a) St, (b) St+kCar e (c) St+iCar. Os espectros foram adquiridos
-  entre 315 e 1785~cm$^{-1}$ e mostram a preservação das principais bandas
-  vibracionais dos polissacarídeos após o preparo dos hidrogéis.}
-  \label{fig:cap05-espectros-raman-completos}
-  \Fonte{Elaborada pelo autor.}
-\end{figure}
 
 \begin{figure}[htbp]
   \centering
@@ -813,7 +797,7 @@ adaptabilidade.
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.92\textwidth]{fig05-09-desejabilidade.png}
+  \includegraphics[width=0.8\textwidth]{fig05-09-desejabilidade.png}
   \caption[Mapeamento multivariado do desempenho.]
   {Mapeamento multivariado do desempenho das formulações selecionadas.
   Os eixos representam adaptabilidade ao fluxo, retenção da forma, recuperação

@@ -118,6 +118,7 @@
 \definecolor{fambtodo}{HTML}{A24A00}
 \definecolor{fambcover}{HTML}{1094AB}
 \definecolor{fambcoversecondary}{HTML}{64C4D2}
+\definecolor{fambyellow}{HTML}{fcb421}
 
 \newcommand{\notadeestrutura}[1]{%
   \ifthesisdraft
@@ -177,40 +178,44 @@
       \raggedright
 
       \includegraphics[
-        width=2.8cm,
+        width=3.6cm,
         trim={30 120 20 120},
         clip
       ]{lib/usp-logo.png}\par
 
-      \vspace{0.7cm}
+      \vspace{0.25cm}
 
-      {\footnotesize\bfseries
+      {\footnotesize
         \MakeUppercase{\imprimirinstituicao}\par
         \MakeUppercase{\imprimirdepartamento}\par
         \MakeUppercase{\imprimirprogramacapa}\par}
 
-      \vspace{3.0cm}
+      \vspace{4.5cm}
 
       \noindent\makebox[\linewidth][r]{%
         \begingroup
         \setlength{\fboxsep}{0.38cm}%
         \colorbox{fambcover}{%
-          \begin{minipage}{9.55cm}
+          \begin{minipage}{12.0cm}  % tamanho do quadrado do título
             \color{white}
             \noindent
+            % \begin{minipage}[c]{0.07cm}
+            %   \color{fambyellow}\rule{3.5pt}{4.0cm}
+            % \end{minipage}%
+            % \begin{minipage}[c]{0.14cm}
+            %   \color{fambcoversecondary}\rule{3.5pt}{4.0cm}
+            % \end{minipage}%
             \begin{minipage}[c]{0.14cm}
-              \color{fambcoversecondary}\rule{2.2pt}{4.0cm}
+              \color{fambcoversecondary}\rule{1.5pt}{4.0cm}
             \end{minipage}%
             \hspace{0.26cm}%
-            \begin{minipage}[c]{8.85cm}
+            \begin{minipage}[c]{11.0cm}  % tamanho do parágrafo do título
               \raggedright
               \hyphenpenalty=10000
               \exhyphenpenalty=10000
-              {\footnotesize\bfseries
-                \MakeUppercase{Tese de Doutorado}\par}
-              \vspace{0.22cm}
-              {\fontsize{14pt}{15.6pt}\selectfont\bfseries
-                \MakeUppercase{\imprimirtitulo}\par}
+              {\footnotesize\MakeUppercase{Tese de Doutorado}\par}
+              \vspace{0.36cm}  % espaço entre 'tese de doutorado' e título
+              {\fontsize{14pt}{15.6pt}\selectfont\bfseries\MakeUppercase{\imprimirtitulo}\par}
             \end{minipage}
           \end{minipage}%
         }%
@@ -225,7 +230,7 @@
 
         \vfill
 
-        {\small\MakeUppercase{\imprimirlocal}, SP\par
+        {\small\MakeUppercase{\imprimirlocal}\par
         \imprimirdata\par}
       \end{center}
     \end{SingleSpace}
